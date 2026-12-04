@@ -1,19 +1,18 @@
 <!doctype html>
-<html lang="vi">
-<head>
+<html lang="vi"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ICCA Consulting | Dịch vụ kế toán – thuế trọn gói cho doanh nghiệp</title>
-<meta name="description" content="ICCA Consulting — dịch vụ kế toán, kê khai thuế, báo cáo tài chính trọn gói cho doanh nghiệp tại TP.HCM. Vận hành bởi Công ty TNHH ACCA Consulting Vietnam.">
-<link rel="canonical" href="https://icca.vn/kt/">
+<title>Dịch vụ kế toán trọn gói TP.HCM – Kê khai thuế, BCTC | ICCA Consulting</title>
+<meta name="description" content="Dịch vụ kế toán trọn gói tại TP.HCM: ghi sổ, kê khai thuế hằng tháng/quý, báo cáo tài chính, quyết toán thuế, lương – BHXH. Báo phí rõ ràng sau khi xem hồ sơ. Tư vấn qua Zalo 0938 847 699.">
+
 <meta name="theme-color" content="#F7F4ED">
-<meta property="og:title" content="ICCA Consulting — Accounting & Tax Services in Vietnam">
-<meta property="og:description" content="Clarity. Compliance. Confidence. Accounting, tax and corporate advisory for businesses operating in Vietnam.">
-<meta property="og:type" content="website">
+
+
+
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23173A32'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='26' fill='%23F7F4ED'%3EI%3C/text%3E%3Ccircle cx='46' cy='18' r='3' fill='%23B49152'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600&amp;family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
 <style>
 /* =========================================================
    ICCA CONSULTING (icca.vn/kt) — Design System
@@ -691,7 +690,7 @@ body.no-notes .ed-note, body.no-notes .ed-only { display: none !important; }
 @media (max-width: 760px) {
   .sticky-hc { display: none; }
   .m-bar {
-    display: grid; grid-template-columns: 1fr 2fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
+    display: grid; grid-template-columns: 1fr 1fr 2fr; position: fixed; left: 0; right: 0; bottom: 0; z-index: 45;
     background: var(--ivory); border-top: 1px solid var(--line); padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom)); gap: 10px;
     transform: translateY(110%); transition: transform .4s var(--ease);
   }
@@ -986,11 +985,25 @@ h1 em, h2 em, h3 em { color: var(--gold-dark); font-weight: 500; }
   .need-grid div { font-size: 20px; }
 }
 
+/* ---- Liên hệ nhanh (Zalo / Gọi) + form lead ---- */
+.float-contact{position:fixed;right:18px;bottom:84px;z-index:60;display:flex;flex-direction:column;gap:8px}
+.float-contact a{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;min-width:132px;padding:9px 14px;border-radius:10px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.18);line-height:1.15;transition:transform .2s}
+.float-contact a:hover{transform:translateY(-2px)}
+.float-contact b{font-size:14px;font-weight:600;letter-spacing:.02em}
+.float-contact span{font-size:11.5px;opacity:.85}
+.fc-zalo{background:#0068FF;color:#fff}
+.fc-call{background:#0F2A25;color:#F5F0E6;border:1px solid rgba(217,192,142,.45)}
+.lead-copy{width:100%;margin-top:14px;font:inherit;font-size:13px;padding:10px;border:1px solid rgba(0,0,0,.12);border-radius:8px;background:rgba(0,0,0,.02);resize:vertical}
+.m-bar .zl{background:#0068FF;color:#fff}
+@media (max-width:860px){.float-contact{display:none}}
+
+.h1-kw{display:block;font-family:'Be Vietnam Pro',sans-serif;font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-dark,#8C6D3A);margin-bottom:14px;font-style:normal}
+
 </style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
+  "@type": ["AccountingService", "ProfessionalService"],
   "name": "ICCA Consulting",
   "url": "https://icca.vn/kt/",
   "legalName": "CÔNG TY TNHH ACCA CONSULTING VIETNAM",
@@ -1005,88 +1018,495 @@ h1 em, h2 em, h3 em { color: var(--gold-dark); font-weight: 500; }
   "serviceType": ["Accounting services", "Tax consulting", "Company formation", "Corporate legal advisory", "Payroll services", "Corporate compliance"]
 }
 </script>
-</head>
+<link rel="canonical" href="https://icca.vn/kt/"><link rel="alternate" hreflang="vi" href="https://icca.vn/kt/"><link rel="alternate" hreflang="en" href="https://icca.vn/kt/?lang=en"><meta property="og:type" content="website"><meta property="og:title" content="Dịch vụ kế toán trọn gói TP.HCM – Kê khai thuế, BCTC | ICCA Consulting"><meta property="og:description" content="Dịch vụ kế toán trọn gói tại TP.HCM: ghi sổ, kê khai thuế hằng tháng/quý, báo cáo tài chính, quyết toán thuế, lương – BHXH. Báo phí rõ ràng sau khi xem hồ sơ. Tư vấn qua Zalo 0938 847 699."><meta property="og:url" content="https://icca.vn/kt/"><meta property="og:locale" content="vi_VN"><meta property="og:site_name" content="ICCA Consulting"></head>
 <body>
 <a class="sr" href="#app">Skip to content</a>
 
 <header class="site-header">
   <div class="wrap nav">
-    <a class="logo" href="#/" aria-label="ICCA Consulting — Home">
+    <a class="logo" href="/kt/" aria-label="ICCA Consulting — Home">
       <b>ICCA<i></i></b>
       <span>CONSULTING</span>
     </a>
     <ul class="menu">
-      <li><a href="#/" data-nav="home" data-vi="Trang chủ" data-en="Home">Trang chủ</a></li>
-      <li><a href="#/about" data-nav="about" data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</a></li>
-      <li><a href="#/services" data-nav="services" data-vi="Dịch vụ" data-en="Services">Dịch vụ</a><div class="mega" id="mega"></div></li>
-      <li><a href="#/industries" data-nav="industries" data-vi="Khách hàng" data-en="Industries">Khách hàng</a></li>
-      <li><a href="#/insights" data-nav="insights" data-vi="Insights" data-en="Insights">Insights</a></li>
-      <li><a href="#/resources" data-nav="resources" data-vi="Tài liệu" data-en="Resources">Tài liệu</a></li>
-      <li><a href="#/contact" data-nav="contact" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
+      <li><a href="/kt/" data-nav="home" data-vi="Trang chủ" data-en="Home" class="active">Trang chủ</a></li>
+      <li><a href="/kt/ve-chung-toi/" data-nav="about" data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</a></li>
+      <li><a href="/kt/dich-vu/" data-nav="services" data-vi="Dịch vụ" data-en="Services">Dịch vụ</a><div class="mega" id="mega"><a href="/kt/dich-vu-ke-toan/"><span class="n">01</span><span><b>Dịch vụ kế toán</b><small>Kế toán thuê ngoài</small></span></a><a href="/kt/dich-vu-thue/"><span class="n">02</span><span><b>Dịch vụ thuế</b><small>Tuân thủ &amp; tư vấn thuế</small></span></a><a href="/kt/thanh-lap-doanh-nghiep/"><span class="n">03</span><span><b>Thành lập doanh nghiệp</b><small>Doanh nghiệp trong nước &amp; FDI</small></span></a><a href="/kt/tu-van-phap-ly-doanh-nghiep/"><span class="n">04</span><span><b>Tư vấn pháp lý doanh nghiệp</b><small>Thay đổi &amp; quản trị doanh nghiệp</small></span></a><a href="/kt/dich-vu-tinh-luong-bhxh/"><span class="n">05</span><span><b>Tiền lương &amp; Hành chính nhân sự</b><small>Lương – TNCN – BHXH</small></span></a><a href="/kt/tuan-thu-doanh-nghiep/"><span class="n">06</span><span><b>Tuân thủ doanh nghiệp</b><small>Lịch tuân thủ &amp; theo dõi hạn</small></span></a><a href="/kt/nha-dau-tu-nuoc-ngoai/"><span class="n">07</span><span><b>Nhà đầu tư nước ngoài</b><small>Doing business in Vietnam</small></span></a><a href="/kt/dich-vu/"><span class="n">→</span><span><b>Tất cả dịch vụ</b><small>Tổng quan &amp; Service matcher</small></span></a></div></li>
+      <li><a href="/kt/khach-hang/" data-nav="industries" data-vi="Khách hàng" data-en="Industries">Khách hàng</a></li>
+      <li><a href="/kt/kien-thuc/" data-nav="insights" data-vi="Insights" data-en="Insights">Insights</a></li>
+      <li><a href="/kt/tai-lieu/" data-nav="resources" data-vi="Tài liệu" data-en="Resources">Tài liệu</a></li>
+      <li><a href="/kt/lien-he/" data-nav="contact" data-vi="Liên hệ" data-en="Contact">Liên hệ</a></li>
     </ul>
     <div class="nav-right">
-      <div class="lang" role="group" aria-label="Language"><button data-lang="vi">VN</button><span>|</span><button data-lang="en">EN</button></div>
-      <a class="btn sm" href="#/contact" data-vi="Nhận tư vấn" data-en="Get consultation">Nhận tư vấn</a>
+      <div class="lang" role="group" aria-label="Language"><button data-lang="vi" class="on">VN</button><span>|</span><button data-lang="en">EN</button></div>
+      <a class="btn sm" href="/kt/lien-he/" data-vi="Nhận tư vấn" data-en="Get consultation">Nhận tư vấn</a>
       <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
     </div>
   </div>
 </header>
 
 <nav class="mobile-menu" aria-label="Mobile">
-  <a class="top" href="#/"><span data-vi="Trang chủ" data-en="Home">Trang chủ</span><span class="n">01</span></a>
-  <a class="top" href="#/services"><span data-vi="Dịch vụ" data-en="Services">Dịch vụ</span><span class="n">02</span></a>
-  <div class="sub" id="m-sub"></div>
-  <a class="top" href="#/about"><span data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</span><span class="n">03</span></a>
-  <a class="top" href="#/industries"><span data-vi="Khách hàng" data-en="Industries">Khách hàng</span><span class="n">04</span></a>
-  <a class="top" href="#/insights"><span>Insights</span><span class="n">05</span></a>
-  <a class="top" href="#/resources"><span data-vi="Tài liệu" data-en="Resources">Tài liệu</span><span class="n">06</span></a>
-  <a class="top" href="#/contact"><span data-vi="Liên hệ" data-en="Contact">Liên hệ</span><span class="n">07</span></a>
+  <a class="top" href="/kt/"><span data-vi="Trang chủ" data-en="Home">Trang chủ</span><span class="n">01</span></a>
+  <a class="top" href="/kt/dich-vu/"><span data-vi="Dịch vụ" data-en="Services">Dịch vụ</span><span class="n">02</span></a>
+  <div class="sub" id="m-sub"><a href="/kt/dich-vu-ke-toan/">Dịch vụ kế toán</a><a href="/kt/dich-vu-thue/">Dịch vụ thuế</a><a href="/kt/thanh-lap-doanh-nghiep/">Thành lập doanh nghiệp</a><a href="/kt/tu-van-phap-ly-doanh-nghiep/">Tư vấn pháp lý doanh nghiệp</a><a href="/kt/dich-vu-tinh-luong-bhxh/">Tiền lương &amp; Hành chính nhân sự</a><a href="/kt/tuan-thu-doanh-nghiep/">Tuân thủ doanh nghiệp</a><a href="/kt/nha-dau-tu-nuoc-ngoai/">Nhà đầu tư nước ngoài</a></div>
+  <a class="top" href="/kt/ve-chung-toi/"><span data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</span><span class="n">03</span></a>
+  <a class="top" href="/kt/khach-hang/"><span data-vi="Khách hàng" data-en="Industries">Khách hàng</span><span class="n">04</span></a>
+  <a class="top" href="/kt/kien-thuc/"><span>Insights</span><span class="n">05</span></a>
+  <a class="top" href="/kt/tai-lieu/"><span data-vi="Tài liệu" data-en="Resources">Tài liệu</span><span class="n">06</span></a>
+  <a class="top" href="/kt/lien-he/"><span data-vi="Liên hệ" data-en="Contact">Liên hệ</span><span class="n">07</span></a>
   <div class="m-cta">
-    <a class="btn" href="#check" data-vi='Kiểm tra doanh nghiệp <span class="arr">→</span>' data-en='Check your business <span class="arr">→</span>'>Kiểm tra doanh nghiệp</a>
+    <a class="btn" href="#check" data-vi="Kiểm tra doanh nghiệp &lt;span class=&quot;arr&quot;&gt;→&lt;/span&gt;" data-en="Check your business &lt;span class=&quot;arr&quot;&gt;→&lt;/span&gt;">Kiểm tra doanh nghiệp <span class="arr">→</span></a>
     <a class="btn ghost" href="tel:+84938847699" data-vi="Gọi 0938 847 699" data-en="Call +84 938 847 699">Gọi 0938 847 699</a>
   </div>
 </nav>
 
-<main id="app"></main>
+<main id="app" class="">
+  <section class="hero bg-ink">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow rv in">ICCA Consulting · Accounting &amp; Tax</div>
+        <h1 class="rv in"><span class="l">Dịch vụ kế toán</span><span class="l">trọn gói.</span><span class="l">Rõ ràng mỗi tháng.</span></h1>
+        <p class="sub rv d1 in">Ghi sổ, kê khai thuế, báo cáo tài chính — được thực hiện đúng hạn, chính xác và có người chịu trách nhiệm.</p>
+        <p class="support rv d1 in">ICCA Consulting cung cấp dịch vụ kế toán, thuế, thành lập doanh nghiệp và tư vấn pháp lý doanh nghiệp cho các công ty đang hoạt động hoặc đầu tư tại Việt Nam.</p>
+        <p class="for rv d2 in"><b>Dành cho</b> doanh nghiệp mới thành lập, SME, doanh nghiệp đang hoạt động, doanh nghiệp FDI và nhà đầu tư nước ngoài tại Việt Nam.</p>
+        <div class="btn-row rv d3 in">
+          <a class="btn" href="#check">Kiểm tra doanh nghiệp <span class="arr">→</span></a>
+          <a class="btn ghost" href="/kt/dich-vu-ke-toan/">Xem gói kế toán</a>
+        </div>
+        <p class="hero-note rv d4 in">2–3 phút · Không cần số điện thoại · Kết quả hiển thị ngay &nbsp;·&nbsp; <a class="link" href="/kt/dich-vu/" style="font-size:11.5px">Xem dịch vụ <span class="arr">→</span></a></p>
+      </div>
+      
+  <div class="hero-visual rv d2 in" aria-hidden="true">
+    <svg class="hv-draw" viewBox="0 0 480 600" fill="none">
+      <defs>
+        <radialGradient id="lg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#B49152" stop-opacity=".55"></stop><stop offset="1" stop-color="#B49152" stop-opacity="0"></stop></radialGradient>
+        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" stroke="#F7F4ED" stroke-opacity=".05"></path></pattern>
+      </defs>
+      <rect x="0" y="0" width="480" height="560" fill="url(#grid)"></rect>
+      <rect x="40" y="40" width="400" height="480" fill="#132F29"></rect>
+      <!-- Structure: architectural verticals -->
+      <g stroke="#F7F4ED" stroke-opacity=".16">
+        <line class="draw" x1="120" y1="520" x2="120" y2="220"></line><line class="draw d2" x1="200" y1="520" x2="200" y2="170"></line>
+        <line class="draw" x1="280" y1="520" x2="280" y2="130"></line><line class="draw d2" x1="360" y1="520" x2="360" y2="100"></line>
+        <line class="draw d3" x1="40" y1="440" x2="440" y2="440"></line><line class="draw d3" x1="40" y1="360" x2="440" y2="360"></line><line class="draw d3" x1="40" y1="280" x2="440" y2="280"></line>
+      </g>
+      <!-- Growth: rising path -->
+      <path class="draw d2" d="M40 470 L120 430 L200 400 L280 330 L360 250 L440 190" stroke="#81988B" stroke-width="1.5"></path>
+      <g fill="#F7F4ED"><circle cx="120" cy="430" r="3"></circle><circle cx="200" cy="400" r="3"></circle><circle cx="280" cy="330" r="3"></circle><circle cx="360" cy="250" r="3"></circle></g>
+      <!-- Clarity: point of light -->
+      <circle class="glow" cx="360" cy="150" r="70" fill="url(#lg)"></circle>
+      <circle cx="360" cy="150" r="4.5" fill="#B49152"></circle>
+      <line class="draw d3" x1="360" y1="150" x2="360" y2="520" stroke="#B49152" stroke-opacity=".6" stroke-dasharray="2 6"></line>
+      <g font-family="Be Vietnam Pro, sans-serif" font-size="10" letter-spacing="2.4" fill="#F7F4ED" fill-opacity=".62">
+        <text x="72" y="84">CLARITY</text><text x="72" y="102" fill-opacity=".35">→ STRUCTURE → GROWTH</text>
+      </g>
+      <g font-family="Cormorant Garamond, Georgia, serif" font-size="13" fill="#F7F4ED" fill-opacity=".5">
+        <text x="72" y="500">Số liệu · Nghĩa vụ · Rủi ro · Quyết định</text>
+      </g>
+      <rect x="40" y="40" width="400" height="480" stroke="#B49152" stroke-opacity=".5"></rect>
+    </svg>
+  </div>
+    </div>
+  </section>
+
+  <div class="strip" aria-label="Lĩnh vực"><div class="wrap"><ul>
+    <li>ACCOUNTING</li><li>TAX</li><li>LEGAL</li><li>BUSINESS SETUP</li><li>PAYROLL</li><li>CORPORATE COMPLIANCE</li>
+  </ul></div></div>
+
+  <!-- Problem recognition + Business should be clear -->
+  <section class="section">
+    <div class="wrap">
+      <div class="pr-grid">
+        <div>
+          <div class="eyebrow rv in">Business should be clear</div>
+          <h2 class="rv in">Bạn có thực sự biết doanh nghiệp mình <em>đã cập nhật đầy đủ?</em></h2>
+          <p class="lead rv mt-s in">Doanh nghiệp không nên phải dành quá nhiều thời gian lo lắng liệu hồ sơ kế toán, thuế hay pháp lý đã được thực hiện đúng hay chưa.</p>
+        </div>
+        <div>
+          <ol class="q-list"><li class="rv d0 in"><span class="n">01</span>Hồ sơ đang thiếu gì?</li><li class="rv d1 in"><span class="n">02</span>Nghĩa vụ nào sắp đến hạn?</li><li class="rv d2 in"><span class="n">03</span>Có rủi ro nào cần xử lý?</li><li class="rv d3 in"><span class="n">04</span>Số liệu có đáng tin cậy không?</li><li class="rv d0 in"><span class="n">05</span>Việc gì cần làm tiếp theo?</li></ol>
+          <p class="rv mt-s muted in">ICCA Consulting giúp doanh nghiệp xây dựng một nền tảng vận hành rõ ràng, tuân thủ và có thể kiểm soát.</p>
+        </div>
+      </div>
+      <div class="know"><div class="rv d0 in"><b>Know your numbers.</b><small>Số liệu đáng tin cậy, đúng kỳ.</small></div><div class="rv d1 in"><b>Know your obligations.</b><small>Biết rõ nghĩa vụ và hạn nộp.</small></div><div class="rv d2 in"><b>Know your risks.</b><small>Rủi ro được nêu sớm, không bất ngờ.</small></div><div class="rv d3 in"><b>Know your next move.</b><small>Biết việc gì cần làm tiếp theo.</small></div></div>
+    </div>
+  </section>
+
+  <!-- Business Health Check -->
+  <section class="section bg-white" id="check">
+    <div class="wrap hc-wrap">
+      <div class="hc-intro">
+        <div class="eyebrow rv in">ICCA Business Health Check</div>
+        <h2 class="rv in">Kiểm tra sức khỏe doanh nghiệp.</h2>
+        <p class="lead rv mt-s in">Mất khoảng 2–3 phút để rà soát nhanh tình trạng Kế toán – Thuế – Lao động – BHXH – Pháp lý doanh nghiệp của bạn.</p>
+        <div class="meta rv in">
+          <span>Không chấm điểm, không phán xét — chỉ chỉ ra điều nên xem trước.</span>
+          <span>Không cần số điện thoại để xem kết quả.</span>
+          <span>Câu trả lời chỉ xử lý trên trình duyệt của bạn.</span>
+        </div>
+      </div>
+      <div class="hc rv d1 in" id="hc" aria-live="polite">
+        <div class="hc-top"><span>ICCA Business Health Check</span><span class="count">~ 2–3 phút</span></div>
+        <div class="hc-start">
+          <h3>7 lĩnh vực, trả lời theo hiểu biết hiện tại của bạn.</h3>
+          <ol><li>Doanh nghiệp</li><li>Kế toán</li><li>Thuế</li><li>Hóa đơn</li><li>Tiền lương &amp; BHXH</li><li>Pháp lý doanh nghiệp</li><li>Hạn nộp</li></ol>
+          <div class="btn-row"><button class="btn" data-hc="start">Bắt đầu kiểm tra <span class="arr">→</span></button><span class="small muted">“Không chắc” cũng là một câu trả lời hợp lệ.</span></div>
+        </div></div>
+    </div>
+  </section>
+
+  <!-- Service matcher -->
+  <section class="section bg-ink">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">Service matcher</div><h2 class="rv in">Chưa chắc cần dịch vụ nào?</h2></div>
+        <p class="lead rv in">Hãy chọn tình huống gần nhất với bạn. Chúng tôi sẽ chỉ ra nên bắt đầu từ đâu.</p>
+      </div>
+      <div class="matcher rv in" id="matcher"><ul class="m-list"><li><button data-i="0" class="on">Tôi vừa thành lập công ty. <span class="arr">→</span></button></li><li><button data-i="1" class="">Tôi không biết công ty còn thiếu hồ sơ gì. <span class="arr">→</span></button></li><li><button data-i="2" class="">Kế toán cũ vừa nghỉ. <span class="arr">→</span></button></li><li><button data-i="3" class="">Tôi chuẩn bị quyết toán thuế. <span class="arr">→</span></button></li><li><button data-i="4" class="">Công ty bắt đầu tuyển nhân viên. <span class="arr">→</span></button></li><li><button data-i="5" class="">Tôi là nhà đầu tư nước ngoài. <span class="arr">→</span></button></li><li><button data-i="6" class="">Tôi muốn thuê ngoài toàn bộ kế toán. <span class="arr">→</span></button></li><li><button data-i="7" class="">Tôi không biết mình cần dịch vụ gì. <span class="arr">→</span></button></li></ul><div class="m-panel" id="m-panel"><div class="m-fade"><div class="k">Nên bắt đầu với</div><h3>Thủ tục sau cấp phép + Thiết lập kế toán</h3><p>Một số nghĩa vụ bắt đầu ngay sau khi có giấy phép. Làm đúng từ tháng đầu giúp tránh phải dựng lại sổ sách sau này.</p><div class="first"><b>Bước đầu tiên</b>Đối chiếu checklist sau cấp phép với tình trạng hiện tại.</div></div>
+        <div class="btn-row"><a class="btn" href="#/services/business-setup">Xem chi tiết <span class="arr">→</span></a><a class="link" href="#/contact">Trao đổi <span class="arr">→</span></a></div></div></div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">Our services</div><h2 class="rv in">Dịch vụ chuyên môn cho doanh nghiệp hoạt động tại Việt Nam.</h2></div>
+        <p class="lead rv in">Mỗi dịch vụ được mô tả bằng kết quả bạn nhận được — không chỉ bằng đầu việc chúng tôi làm.</p>
+      </div>
+      <div class="svc-grid">
+    <article class="svc rv d0 in">
+      <span class="big" aria-hidden="true">01</span>
+      <div class="tag">01 — Kế toán thuê ngoài</div>
+      <h3>Dịch vụ kế toán</h3>
+      <p class="outcome">Sổ sách được tổ chức gọn gàng, cập nhật đúng kỳ và sẵn sàng khi ban lãnh đạo, kiểm toán hay cơ quan quản lý cần đến.</p>
+      <ul><li>Ghi sổ kế toán</li><li>Kế toán hàng tháng</li><li>Báo cáo tài chính</li><li>Báo cáo quản trị</li><li>Rà soát sổ sách</li><li>Thiết lập hệ thống kế toán</li></ul>
+      <a class="link" href="/kt/dich-vu-ke-toan/">Xem dịch vụ kế toán <span class="arr">→</span></a>
+    </article>
+    <article class="svc rv d1 in">
+      <span class="big" aria-hidden="true">02</span>
+      <div class="tag">02 — Tuân thủ &amp; tư vấn thuế</div>
+      <h3>Dịch vụ thuế</h3>
+      <p class="outcome">Biết rõ tờ khai nào đã nộp, nộp khi nào và doanh nghiệp cần chuẩn bị gì cho kỳ tiếp theo.</p>
+      <ul><li>Kê khai tuân thủ thuế</li><li>Thuế GTGT (VAT)</li><li>Thuế TNCN (PIT)</li><li>Thuế TNDN (CIT)</li><li>Thuế nhà thầu (FCT)</li><li>Rà soát thuế</li><li>Quyết toán thuế</li><li>Tư vấn thuế</li><li>Hỗ trợ khi kiểm tra thuế</li></ul>
+      <a class="link" href="/kt/dich-vu-thue/">Xem dịch vụ thuế <span class="arr">→</span></a>
+    </article>
+    <article class="svc rv d2 in">
+      <span class="big" aria-hidden="true">03</span>
+      <div class="tag">03 — Doanh nghiệp trong nước &amp; FDI</div>
+      <h3>Thành lập doanh nghiệp</h3>
+      <p class="outcome">Bắt đầu hoạt động với cấu trúc phù hợp, giấy phép đầy đủ và danh sách rõ ràng những việc cần làm tiếp theo.</p>
+      <ul><li>Công ty TNHH</li><li>Công ty cổ phần</li><li>Doanh nghiệp có vốn nước ngoài</li><li>Văn phòng đại diện</li><li>Chi nhánh</li><li>Đăng ký doanh nghiệp</li><li>Hỗ trợ đăng ký đầu tư</li><li>Thủ tục sau cấp phép</li></ul>
+      <a class="link" href="/kt/thanh-lap-doanh-nghiep/">Bắt đầu thành lập <span class="arr">→</span></a>
+    </article>
+    <article class="svc rv d0 in">
+      <span class="big" aria-hidden="true">04</span>
+      <div class="tag">04 — Thay đổi &amp; quản trị doanh nghiệp</div>
+      <h3>Tư vấn pháp lý doanh nghiệp</h3>
+      <p class="outcome">Giữ hồ sơ pháp lý của công ty luôn khớp với cách doanh nghiệp đang thực sự vận hành.</p>
+      <ul><li>Thay đổi đăng ký kinh doanh</li><li>Thay đổi vốn</li><li>Thay đổi người đại diện</li><li>Thay đổi địa chỉ</li><li>Quản trị doanh nghiệp</li><li>Hợp đồng</li><li>Tuân thủ doanh nghiệp</li><li>Hỗ trợ giấy phép</li></ul>
+      <a class="link" href="/kt/tu-van-phap-ly-doanh-nghiep/">Tư vấn pháp lý <span class="arr">→</span></a>
+    </article>
+    <article class="svc rv d1 in">
+      <span class="big" aria-hidden="true">05</span>
+      <div class="tag">05 — Lương – TNCN – BHXH</div>
+      <h3>Tiền lương &amp; Hành chính nhân sự</h3>
+      <p class="outcome">Biết chính xác nhân viên nhận bao nhiêu và công ty cần kê khai, nộp những gì.</p>
+      <ul><li>Tính lương</li><li>Thuế TNCN</li><li>Bảo hiểm xã hội</li><li>Hành chính lao động</li><li>Tiếp nhận &amp; nghỉ việc</li><li>Hỗ trợ tuân thủ lao động</li><li>Báo cáo lương hàng tháng</li></ul>
+      <a class="link" href="/kt/dich-vu-tinh-luong-bhxh/">Xem dịch vụ tiền lương <span class="arr">→</span></a>
+    </article>
+    <article class="svc rv d2 in">
+      <span class="big" aria-hidden="true">06</span>
+      <div class="tag">06 — Lịch tuân thủ &amp; theo dõi hạn</div>
+      <h3>Tuân thủ doanh nghiệp</h3>
+      <p class="outcome">Nhìn thấy mọi nghĩa vụ, hạn chót và người phụ trách ở một nơi — trước khi có việc gì bị trễ.</p>
+      <ul><li>Hạn kế toán</li><li>Hạn thuế</li><li>Giấy phép</li><li>Tuân thủ lao động</li><li>Bảo hiểm xã hội</li><li>Hồ sơ doanh nghiệp</li><li>Nghĩa vụ hằng năm</li></ul>
+      <a class="link" href="/kt/tuan-thu-doanh-nghiep/">Hỗ trợ tuân thủ <span class="arr">→</span></a>
+    </article></div>
+    </div>
+  </section>
+
+  <!-- Deliverables -->
+  <section class="section bg-ivory2">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">Know what you're paying for</div><h2 class="rv in">Bạn nhận được gì mỗi tháng?</h2></div>
+        <p class="lead rv in">Dịch vụ kế toán thường vô hình. Đây là những tài liệu cụ thể bạn sẽ nhận được và làm việc cùng. Dữ liệu dưới đây là minh họa.</p>
+      </div>
+      <div class="dl rv in" id="deliverables"><ul class="dl-tabs"><li><button data-i="0" class="on"><span class="n">01</span>Checklist kế toán tháng</button></li><li><button data-i="1" class=""><span class="n">02</span>Tình trạng kê khai thuế</button></li><li><button data-i="2" class=""><span class="n">03</span>Tổng hợp lương</button></li><li><button data-i="3" class=""><span class="n">04</span>Lịch tuân thủ</button></li><li><button data-i="4" class=""><span class="n">05</span>Danh sách chứng từ cần gửi</button></li><li><button data-i="5" class=""><span class="n">06</span>Báo cáo quản trị tháng</button></li><li><button data-i="6" class=""><span class="n">07</span>Theo dõi hạn chót</button></li></ul><div id="dl-doc"><div class="m-fade"><div class="doc"><span class="sample-badge">Mẫu minh họa</span>
+        <div class="doc-head"><div class="t">Checklist kế toán tháng</div><div class="m">Công ty Mẫu TNHH<br>Kỳ: Tháng 08</div></div>
+        <div class="doc-body"><table><thead><tr><th class="">#</th><th class="">Hạng mục</th><th class="">Phụ trách</th><th class="">Trạng thái</th></tr></thead>
+        <tbody><tr><td class="">01</td><td class="">Ghi nhận hóa đơn đầu vào, đầu ra</td><td class="">ICCA</td><td class=""><span class="pill ok">● Hoàn tất</span></td></tr><tr><td class="">02</td><td class="">Đối chiếu sao kê ngân hàng</td><td class="">ICCA</td><td class=""><span class="pill ok">● Hoàn tất</span></td></tr><tr><td class="">03</td><td class="">Đối chiếu công nợ phải thu</td><td class="">ICCA</td><td class=""><span class="pill ok">● Hoàn tất</span></td></tr><tr><td class="">04</td><td class="">Xác nhận chi phí chưa có hóa đơn</td><td class="">Khách hàng</td><td class=""><span class="pill wait">◐ Chờ xác nhận</span></td></tr><tr><td class="">05</td><td class="">Trích khấu hao tài sản</td><td class="">ICCA</td><td class=""><span class="pill ok">● Hoàn tất</span></td></tr><tr><td class="">06</td><td class="">Khóa sổ tháng</td><td class="">ICCA</td><td class=""><span class="pill todo">○ Sắp đến hạn</span></td></tr></tbody></table></div>
+        <div class="doc-foot"><span>Người lập: ICCA Consulting</span><span>Dữ liệu minh họa — không phải dữ liệu khách hàng</span></div></div>
+        <div class="doc-why"><span class="k">Giá trị</span><span>Bạn thấy từng bước khóa sổ đã hoàn tất hay chưa — không cần hỏi.</span></div></div></div></div>
+      <div class="mt-m rv in"><a class="link" href="/kt/ve-chung-toi/#how">Xem cách chúng tôi làm việc <span class="arr">→</span></a></div>
+    </div>
+  </section>
+
+  <!-- Pricing transparency -->
+  <section class="section">
+    <div class="wrap price">
+      <div>
+        <div class="eyebrow rv in">Clear scope. Clear fees.</div>
+        <h2 class="rv in">Phạm vi rõ ràng.<br>Phí rõ ràng.</h2>
+        <p class="lead rv mt-s in">Chúng tôi không đưa ra mức giá “từ” để thu hút rồi điều chỉnh sau. Phí được báo sau khi hiểu tình trạng thực tế — và ghi rõ phạm vi, trách nhiệm trong đề xuất.</p>
+        <div class="btn-row rv mt-m in"><a class="btn" href="/kt/lien-he/">Nhận báo giá theo nhu cầu <span class="arr">→</span></a></div>
+        <div class="ed-note mt-s ed-only" data-label="Ghi chú biên tập">Nếu Sếp muốn công khai giá, thêm dòng <b>“Dịch vụ kế toán — từ [giá đã xác nhận]”</b> tại đây. Chỉ dùng giá thật, áp dụng được.</div>
+      </div>
+      <div class="rv d1 in">
+        <p class="caps muted" style="margin-bottom:18px">Phí phụ thuộc vào</p>
+        <div class="factors"><div><b>Số lượng giao dịch</b><small>Số nghiệp vụ phát sinh mỗi tháng.</small></div><div><b>Số lượng hóa đơn</b><small>Hóa đơn đầu vào và đầu ra.</small></div><div><b>Số lượng nhân viên</b><small>Ảnh hưởng đến lương, TNCN, BHXH.</small></div><div><b>Độ phức tạp của hoạt động</b><small>Tồn kho, ngoại tệ, nhiều chi nhánh.</small></div><div><b>Tình trạng thuế</b><small>Các kỳ tồn đọng, vấn đề cần xử lý.</small></div><div><b>Yêu cầu báo cáo</b><small>Báo cáo quản trị, tiếng Anh, tập đoàn.</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section class="section bg-forest why">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">Why businesses work with us</div><h2 class="rv in">Vì sao doanh nghiệp làm việc với chúng tôi.</h2></div>
+        <p class="lead rv in">Không phải những khẩu hiệu. Đây là cách chúng tôi làm việc — và điều bạn có thể kiểm chứng ngay trong tháng đầu tiên.</p>
+      </div>
+      <div class="values"><div class="value rv in"><span class="n">01</span><h3>Giao tiếp rõ ràng</h3><p>Bạn cần biết vấn đề là gì, tại sao nó quan trọng và cần làm gì tiếp theo.</p></div><div class="value rv in"><span class="n">02</span><h3>Thực hiện có trách nhiệm</h3><p>Mỗi công việc được thực hiện dựa trên deadline, hồ sơ và trách nhiệm rõ ràng.</p></div><div class="value rv in"><span class="n">03</span><h3>Tư vấn thực tế</h3><p>Không chỉ nói quy định — giải thích quy định ảnh hưởng thế nào đến hoạt động thực tế của doanh nghiệp.</p></div><div class="value rv in"><span class="n">04</span><h3>Bảo mật</h3><p>Thông tin tài chính và doanh nghiệp được xử lý với mức độ bảo mật phù hợp.</p></div><div class="value rv in"><span class="n">05</span><h3>Đồng hành dài hạn</h3><p>Không chỉ xử lý một hồ sơ. Mục tiêu là trở thành đối tác hỗ trợ doanh nghiệp trong suốt quá trình hoạt động.</p></div></div>
+    </div>
+  </section>
+
+  <!-- Proof -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">Proof</div><h2 class="rv in">Vì sao nên tin ICCA Consulting?</h2></div>
+        <p class="lead rv in">Chúng tôi chỉ đưa lên đây những thông tin có thể kiểm chứng. Thông tin pháp lý của công ty có thể tra cứu công khai.</p>
+      </div>
+      <div class="proof-grid rv in">
+        <div><div class="k">Pháp nhân</div><div class="v">Công ty TNHH</div><div class="s">CÔNG TY TNHH ACCA CONSULTING VIETNAM</div></div>
+        <div><div class="k">Mã số thuế</div><div class="v num">0316119996</div><div class="s">Tra cứu công khai trên hệ thống thuế</div></div>
+        <div><div class="k">Hoạt động từ</div><div class="v num">16/01/2020</div><div class="s">Theo đăng ký doanh nghiệp</div></div>
+        <div><div class="k">Trụ sở</div><div class="v" style="font-size:19px">TP. Hồ Chí Minh</div><div class="s">232 Nguyễn Lương Bằng, Phường Tân Mỹ, TP. Hồ Chí Minh, Việt Nam</div></div>
+        <div class="span2"><div class="k">Quy trình thực tế</div><div class="v" style="font-size:21px">Tìm hiểu → Rà soát → Đề xuất → Thực hiện → Đồng hành</div><div class="s"><a class="link" href="#how" style="font-size:11px">Xem quy trình <span class="arr">→</span></a></div></div>
+        <div class="span2"><div class="k">Tài liệu bàn giao thực tế</div><div class="v" style="font-size:21px">7 loại tài liệu bạn nhận được mỗi kỳ</div><div class="s">Checklist, tình trạng kê khai, tổng hợp lương, lịch tuân thủ…</div></div>
+      </div>
+      <div class="proof-slots">
+        <div class="ed-note" data-label="Chờ bằng chứng thật — Case study">Thêm 2–3 case study <b>có thật</b> (đã được khách đồng ý hoặc ẩn danh hợp lý): Tình huống → Việc đã làm → Kết quả. Không dùng số liệu ước đoán.</div>
+        <div class="ed-note" data-label="Chờ bằng chứng thật — Đánh giá khách hàng">Thêm lời nhận xét <b>thật</b> kèm tên, chức danh, công ty (có sự đồng ý). Có thể bổ sung: số năm kinh nghiệm của đội ngũ, chứng chỉ chuyên môn đã xác minh, số doanh nghiệp đã hỗ trợ.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- You may not need all our services -->
+  <section class="section bg-white">
+    <div class="wrap notall">
+      <div>
+        <div class="eyebrow rv in">An honest starting point</div>
+        <h2 class="rv in">Có thể bạn <em>không cần</em> tất cả dịch vụ của chúng tôi.</h2>
+        <p class="lead rv mt-s in">Và điều đó hoàn toàn bình thường. Mỗi doanh nghiệp có một tình trạng khác nhau. Trước khi đề xuất dịch vụ, chúng tôi ưu tiên xác định đúng nhu cầu.</p>
+        <div class="btn-row rv mt-m in"><a class="btn" href="#check">Cùng xác định bạn thực sự cần gì <span class="arr">→</span></a></div>
+      </div>
+      <div class="need-grid rv d1 in">
+        <div><small>01</small>Bạn đang cần gì.</div>
+        <div><small>02</small>Bạn chưa cần gì.</div>
+        <div><small>03</small>Việc nào nên làm ngay.</div>
+        <div><small>04</small>Việc nào có thể làm sau.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How we work -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">How we work</div><h2 class="rv in">Cách chúng tôi làm việc.</h2></div>
+        <p class="lead rv in">Năm bước, một đầu mối trách nhiệm. Bạn luôn biết công việc đang ở bước nào.</p>
+      </div>
+      <div class="steps rv-steps"><div class="step rv in"><div class="dot">01</div><h4>Tìm hiểu</h4><p>Chúng tôi tìm hiểu mô hình kinh doanh và nhu cầu thực tế.</p></div><div class="step rv in"><div class="dot">02</div><h4>Rà soát</h4><p>Xác định tình trạng hồ sơ, nghĩa vụ và các vấn đề cần xử lý.</p></div><div class="step rv in"><div class="dot">03</div><h4>Đề xuất</h4><p>Xây dựng phạm vi công việc và phương án phù hợp.</p></div><div class="step rv in"><div class="dot">04</div><h4>Thực hiện</h4><p>Triển khai theo checklist, deadline và đầu mối trách nhiệm rõ ràng.</p></div><div class="step rv in"><div class="dot">05</div><h4>Đồng hành</h4><p>Theo dõi và hỗ trợ doanh nghiệp trong quá trình hoạt động.</p></div></div>
+    </div>
+  </section>
+
+  <!-- What happens next + risk reversal -->
+  <section class="section bg-ivory2">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">What happens next?</div><h2 class="rv in">Điều gì xảy ra sau khi bạn liên hệ?</h2></div>
+        <p class="lead rv in">Không bị gọi dồn dập. Không bị ép ký. Đây là chính xác những gì sẽ diễn ra.</p>
+      </div>
+      
+  <div class="next"><div class="rv d0 in"><div class="n">01</div><h4>Bạn mô tả tình trạng</h4><p>Chỉ cần mô tả vấn đề bạn đang gặp — không cần biết tên dịch vụ.</p></div><div class="rv d1 in"><div class="n">02</div><h4>Chúng tôi xác định phạm vi</h4><p>Chúng tôi xác định nội dung cần kiểm tra hoặc xử lý.</p></div><div class="rv d2 in"><div class="n">03</div><h4>Bạn nhận đề xuất rõ ràng</h4><p>Phạm vi công việc, trách nhiệm, thời gian và phí được trình bày rõ ràng.</p></div><div class="rv d3 in"><div class="n">04</div><h4>Bạn quyết định</h4><p>Không có áp lực phải ký ngay.</p></div></div>
+      <div class="reversal rv in">
+        <div>
+          <div class="eyebrow rv in">Start with a review</div>
+          <h3>Bắt đầu bằng một lần rà soát.</h3>
+        </div>
+        <div>
+          <p>Bạn chưa cần quyết định sử dụng dịch vụ dài hạn. Hãy bắt đầu bằng việc giúp chúng tôi hiểu tình trạng hiện tại của doanh nghiệp. Sau đó, bạn sẽ biết rõ hơn:</p>
+          <ul><li>Điều gì cần được chú ý</li><li>Điều gì có thể chờ</li><li>Bạn có thể cần hỗ trợ ở đâu</li></ul>
+          <div class="btn-row"><a class="btn" href="#check">Bắt đầu bằng Business Check <span class="arr">→</span></a><a class="link" href="/kt/lien-he/">Bắt đầu trao đổi <span class="arr">→</span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Foreign investor -->
+  <section class="section bg-forest">
+    <div class="wrap fi">
+      <div>
+        <div class="eyebrow rv in">Doing business in Vietnam?</div>
+        <h2 class="rv in">Bạn là nhà đầu tư nước ngoài tại Việt Nam?</h2>
+        <p class="lead rv mt-s in">Bước vào một thị trường mới đồng nghĩa với việc làm quen với những yêu cầu kế toán, thuế, giấy phép và tuân thủ khác biệt.</p>
+        <p class="rv muted in">ICCA Consulting hỗ trợ nhà đầu tư nước ngoài từ thành lập doanh nghiệp đến kế toán, thuế, tiền lương và tuân thủ doanh nghiệp định kỳ — với một đầu mối làm việc bằng tiếng Anh.</p>
+        <div class="btn-row rv mt-m in"><a class="btn" href="/kt/nha-dau-tu-nuoc-ngoai/">Trao đổi với đội ngũ Việt Nam <span class="arr">→</span></a><a class="btn ghost" href="/kt/tai-lieu/">Vietnam Setup Guide</a></div>
+      </div>
+      <ol class="flow rv d1 in"><li><span class="d">01</span><div><b>Enter Vietnam</b><small>Đánh giá ngành nghề, cấu trúc đầu tư</small></div></li><li><span class="d">02</span><div><b>Business Setup</b><small>Đăng ký đầu tư, đăng ký doanh nghiệp</small></div></li><li><span class="d">03</span><div><b>Accounting Setup</b><small>Chế độ kế toán, phần mềm, sổ sách</small></div></li><li><span class="d">04</span><div><b>Tax Registration</b><small>Đăng ký thuế, hóa đơn điện tử</small></div></li><li><span class="d">05</span><div><b>Payroll &amp; HR</b><small>Lương, BHXH, lao động nước ngoài</small></div></li><li><span class="d">06</span><div><b>Monthly Compliance</b><small>Kê khai, báo cáo, lịch tuân thủ</small></div></li><li><span class="d">07</span><div><b>Ongoing Advisory</b><small>Tư vấn khi doanh nghiệp phát triển</small></div></li></ol>
+    </div>
+  </section>
+
+  <!-- Who we serve -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">Who we work with</div><h2 class="rv in">Chúng tôi làm việc với ai.</h2></div>
+        <p class="lead rv in">Mỗi nhóm doanh nghiệp có một điểm bắt đầu khác nhau.</p>
+      </div>
+      <div class="who"><a class="rv d0 in" href="/kt/thanh-lap-doanh-nghiep/"><span class="n">01</span><h4>Startup</h4><p>Thiết lập đúng từ đầu, chi phí vận hành phù hợp giai đoạn.</p></a><a class="rv d1 in" href="/kt/dich-vu-ke-toan/"><span class="n">02</span><h4>Doanh nghiệp SME</h4><p>Kế toán, thuế, lương hàng tháng — một đầu mối.</p></a><a class="rv d2 in" href="/kt/nha-dau-tu-nuoc-ngoai/"><span class="n">03</span><h4>Doanh nghiệp FDI</h4><p>Tuân thủ tại Việt Nam, báo cáo bằng tiếng Anh cho công ty mẹ.</p></a><a class="rv d3 in" href="/kt/dich-vu-tinh-luong-bhxh/"><span class="n">04</span><h4>Dịch vụ chuyên môn</h4><p>Doanh thu theo hợp đồng, chi phí nhân sự là trọng tâm.</p></a><a class="rv d0 in" href="/kt/dich-vu-ke-toan/"><span class="n">05</span><h4>Công ty thương mại</h4><p>Khối lượng hóa đơn lớn, hàng tồn kho, công nợ.</p></a><a class="rv d1 in" href="/kt/dich-vu-thue/"><span class="n">06</span><h4>Công ty tư vấn</h4><p>Hợp đồng dịch vụ, chi trả chuyên gia, giao dịch quốc tế.</p></a><a class="rv d2 in" href="/kt/thanh-lap-doanh-nghiep/"><span class="n">07</span><h4>Công ty mới thành lập</h4><p>Hoàn tất thủ tục sau cấp phép và sổ sách ngay tháng đầu.</p></a><a class="rv d3 in" href="/kt/nha-dau-tu-nuoc-ngoai/"><span class="n">08</span><h4>Nhà đầu tư nước ngoài</h4><p>Từ cấu trúc đầu tư đến vận hành hàng tháng.</p></a></div>
+    </div>
+  </section>
+
+  <!-- Insights -->
+  <section class="section bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">Insights</div><h2 class="rv in">Góc nhìn cho doanh nghiệp tại Việt Nam.</h2></div>
+        <div class="rv in"><a class="link" href="/kt/kien-thuc/">Tất cả bài viết <span class="arr">→</span></a></div>
+      </div>
+      <div class="journal">
+        <a class="j-lead rv in" href="/kt/kien-thuc/foreign-investors-before-setup/"><div class="j-cover"><svg viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g stroke="#F7F4ED" stroke-opacity=".1"><line x1="0" y1="0" x2="0" y2="450"></line><line x1="80" y1="0" x2="80" y2="450"></line><line x1="160" y1="0" x2="160" y2="450"></line><line x1="240" y1="0" x2="240" y2="450"></line><line x1="320" y1="0" x2="320" y2="450"></line><line x1="400" y1="0" x2="400" y2="450"></line><line x1="480" y1="0" x2="480" y2="450"></line><line x1="560" y1="0" x2="560" y2="450"></line><line x1="640" y1="0" x2="640" y2="450"></line><line x1="720" y1="0" x2="720" y2="450"></line><line x1="800" y1="0" x2="800" y2="450"></line><line x1="0" y1="0" x2="800" y2="0"></line><line x1="0" y1="90" x2="800" y2="90"></line><line x1="0" y1="180" x2="800" y2="180"></line><line x1="0" y1="270" x2="800" y2="270"></line><line x1="0" y1="360" x2="800" y2="360"></line><line x1="0" y1="450" x2="800" y2="450"></line></g>
+      <path d="M0 380 L160 340 L320 300 L480 210 L640 150 L800 90" stroke="#81988B" stroke-width="1.5" fill="none"></path>
+      <circle cx="640" cy="150" r="5" fill="#B49152"></circle><circle cx="640" cy="150" r="46" fill="#B49152" fill-opacity=".12"></circle>
+      <text x="560" y="410" font-family="Cormorant Garamond, Georgia, serif" font-size="140" fill="#F7F4ED" fill-opacity=".08">02</text>
+    </svg><span class="issue">Số 02 · FDI</span></div><div class="j-meta"><span class="cat">FDI</span><span>7 phút đọc</span></div><h3>Nhà đầu tư nước ngoài cần biết gì trước khi thành lập công ty tại Việt Nam</h3><p>Giấy phép chỉ là điểm bắt đầu. Những quyết định ở giai đoạn thành lập ảnh hưởng đến thuế, ngân hàng và tuyển dụng trong nhiều năm.</p></a>
+        <div class="j-list"><a class="j-item rv in" href="/kt/kien-thuc/monthly-tax-checklist/"><span class="n">01</span><div><div class="j-meta"><span class="cat">Thuế</span></div><h4>Checklist tuân thủ thuế hàng tháng cho doanh nghiệp tại Việt Nam</h4></div></a><a class="j-item rv in" href="/kt/kien-thuc/vat-cit-pit-guide/"><span class="n">03</span><div><div class="j-meta"><span class="cat">Thuế</span></div><h4>GTGT, TNDN và TNCN: hướng dẫn thực tế cho doanh nghiệp</h4></div></a><a class="j-item rv in" href="/kt/kien-thuc/accounting-after-establishment/"><span class="n">04</span><div><div class="j-meta"><span class="cat">Kế toán</span></div><h4>Nghĩa vụ kế toán sau khi thành lập công ty</h4></div></a><a class="j-item rv in" href="/kt/kien-thuc/compliance-risks-sme/"><span class="n">05</span><div><div class="j-meta"><span class="cat">Tuân thủ</span></div><h4>Những rủi ro tuân thủ thường gặp ở doanh nghiệp SME tại Việt Nam</h4></div></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resources -->
+  <section class="section">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><div class="eyebrow rv in">Practical business resources</div><h2 class="rv in">Tài liệu thực hành cho doanh nghiệp.</h2></div>
+        <p class="lead rv in">Những checklist chúng tôi dùng trong công việc hằng ngày — miễn phí cho doanh nghiệp.</p>
+      </div>
+      <div class="res-grid"><a class="res rv d0 in" href="/kt/tai-lieu/?r=monthly-accounting"><div class="paper"></div><div class="fmt"><b>01</b><span>XLSX · PDF</span></div><h4>Checklist kế toán hàng tháng</h4><p>Các bước khóa sổ tháng, đối chiếu và chứng từ cần có — theo thứ tự thực hiện.</p><span class="link">Tải tài liệu <span class="arr">→</span></span></a><a class="res rv d1 in" href="/kt/tai-lieu/?r=tax-calendar"><div class="paper"></div><div class="fmt"><b>02</b><span>XLSX</span></div><h4>Lịch hạn nộp thuế</h4><p>Khung lịch các nghĩa vụ kê khai, có cột ngày rà soát để cập nhật khi quy định thay đổi.</p><span class="link">Tải tài liệu <span class="arr">→</span></span></a><a class="res rv d2 in" href="/kt/tai-lieu/?r=new-company"><div class="paper"></div><div class="fmt"><b>03</b><span>PDF</span></div><h4>Checklist tuân thủ cho công ty mới</h4><p>Những việc cần hoàn tất sau khi nhận giấy phép.</p><span class="link">Tải tài liệu <span class="arr">→</span></span></a><a class="res rv d0 in" href="/kt/tai-lieu/?r=payroll"><div class="paper"></div><div class="fmt"><b>04</b><span>XLSX · PDF</span></div><h4>Checklist tiền lương</h4><p>Dữ liệu đầu vào, các bước tính và đối chiếu lương – TNCN – BHXH.</p><span class="link">Tải tài liệu <span class="arr">→</span></span></a><a class="res rv d1 in" href="/kt/tai-lieu/?r=year-end"><div class="paper"></div><div class="fmt"><b>05</b><span>PDF</span></div><h4>Checklist khóa sổ cuối năm</h4><p>Chuẩn bị cho báo cáo tài chính năm và quyết toán thuế.</p><span class="link">Tải tài liệu <span class="arr">→</span></span></a><a class="res rv d2 in" href="/kt/tai-lieu/?r=fi-guide"><div class="paper"></div><div class="fmt"><b>06</b><span>PDF · EN</span></div><h4>Hướng dẫn thành lập cho nhà đầu tư nước ngoài</h4><p>Tổng quan quy trình từ cấu trúc đầu tư đến vận hành hàng tháng (tiếng Anh).</p><span class="link">Tải tài liệu <span class="arr">→</span></span></a></div>
+      <div class="mt-m rv in"><a class="btn ghost" href="/kt/tai-lieu/">Tải tài liệu <span class="arr">→</span></a></div>
+    </div>
+  </section>
+
+  
+  <section class="section bg-ink final">
+    <div class="wrap">
+      <div class="eyebrow rv in">Bước tiếp theo</div>
+      <h2 class="rv in">Hãy làm cho doanh nghiệp của bạn <em>rõ ràng hơn.</em></h2>
+      <p class="lead rv in">Cần làm rõ vấn đề kế toán, thuế hay pháp lý doanh nghiệp? Hãy cho chúng tôi biết doanh nghiệp đang cần gì. Đội ngũ của chúng tôi sẽ xem xét và tư vấn bước tiếp theo phù hợp.</p>
+      <div class="row rv in">
+        <p class="muted mb-0">Gửi yêu cầu không ràng buộc bạn phải sử dụng dịch vụ.</p>
+        <div class="btn-row">
+          <a class="btn" href="/kt/lien-he/">Nhận tư vấn <span class="arr">→</span></a>
+          <a class="btn ghost" href="#check">Kiểm tra doanh nghiệp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section bg-white" id="contact-home">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="eyebrow rv in">Contact</div>
+        <h2 class="rv in">Gửi yêu cầu.</h2>
+        <p class="lead rv mt-s in">Hãy cho chúng tôi biết doanh nghiệp đang cần gì. Chúng tôi sẽ xem xét và phản hồi về bước tiếp theo phù hợp.</p>
+        <ul class="info-list rv in">
+          <li><small>Điện thoại</small><a href="tel:+84938847699">0938 847 699</a></li>
+          <li><small>Email</small><a href="mailto:info@accavn.com">info@accavn.com</a></li>
+          <li><small>Văn phòng</small>232 Nguyễn Lương Bằng, Phường Tân Mỹ, TP. Hồ Chí Minh, Việt Nam</li>
+        </ul>
+      </div>
+      <div class="contact-card rv d1 in">
+  <form class="enquiry" id="form-home" novalidate="">
+    <div class="form-help">Chưa chắc mình cần dịch vụ nào? Không sao cả. Hãy mô tả tình trạng, chúng tôi sẽ giúp xác định điểm bắt đầu phù hợp.</div>
+    <div class="form-grid">
+      <div class="field"><label>Họ và tên <span class="req">*</span></label><input name="name" autocomplete="name" required=""><div class="msg">Vui lòng nhập họ tên.</div></div>
+      <div class="field"><label>Tên công ty</label><input name="company" autocomplete="organization"></div>
+      <div class="field"><label>Điện thoại / Zalo <span class="req">*</span></label><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required=""><div class="msg">Vui lòng nhập số điện thoại để chúng tôi liên hệ.</div></div>
+      <div class="field"><label>Email</label><input name="email" type="email" autocomplete="email"></div>
+      <div class="field"><label>Dịch vụ quan tâm</label>
+        <select name="service">
+          <option value="">— Chọn —</option>
+          <option value="accounting">Kế toán</option><option value="tax">Thuế</option><option value="business-setup">Thành lập doanh nghiệp</option><option value="corporate-legal">Pháp lý doanh nghiệp</option><option value="payroll">Tiền lương &amp; BHXH</option><option value="compliance">Tuân thủ</option><option value="other">Khác / Chưa rõ</option>
+        </select></div>
+      <div class="field"><label>Loại hình công ty</label>
+        <select name="ctype">
+          <option value="">— Chọn —</option>
+          <option>Chưa thành lập</option><option>Công ty TNHH</option><option>Công ty cổ phần</option><option>Văn phòng đại diện / Chi nhánh</option><option>Hộ kinh doanh</option><option>Khác</option>
+        </select></div>
+      <div class="field full"><label>Quốc tịch / Loại hình đầu tư</label>
+        <select name="inv">
+          <option value="">— Chọn —</option>
+          <option>Doanh nghiệp Việt Nam</option><option>Doanh nghiệp có vốn nước ngoài (FDI)</option><option>Nhà đầu tư nước ngoài — đang tìm hiểu</option><option>Khác</option>
+        </select></div>
+      <div class="field full"><label>Nội dung <span class="req">*</span></label><textarea name="message" required="" placeholder="Mô tả ngắn tình trạng hoặc câu hỏi của bạn…"></textarea><div class="msg">Vui lòng mô tả ngắn nhu cầu.</div></div>
+      <div class="full field"><label class="check"><input type="checkbox" name="agree" required=""> <span>Tôi đồng ý với <a href="/kt/chinh-sach-bao-mat/">Chính sách bảo mật</a>.</span></label><div class="msg">Vui lòng xác nhận để tiếp tục.</div></div>
+      <div class="full btn-row" style="justify-content:space-between">
+        <p class="form-note">Gửi yêu cầu không ràng buộc bạn phải sử dụng dịch vụ. Thông tin doanh nghiệp của bạn được xử lý bảo mật.</p>
+        <button class="btn" type="submit">Gửi yêu cầu <span class="arr">→</span></button>
+      </div>
+    </div>
+  </form></div>
+    </div>
+  </section></main>
 
 <footer class="site-footer">
   <div class="wrap">
     <div class="f-top">
       <div>
-        <a class="logo" href="#/"><b>ICCA<i></i></b><span>CONSULTING</span></a>
+        <a class="logo" href="/kt/"><b>ICCA<i></i></b><span>CONSULTING</span></a>
         <div class="tag">Accounting • Tax • Corporate Advisory</div>
-        <address data-vi="CÔNG TY TNHH ACCA CONSULTING VIETNAM<br>MST: 0316119996<br>232 Nguyễn Lương Bằng, Phường Tân Mỹ, TP. Hồ Chí Minh<br><a href='tel:+84938847699'>0938 847 699</a> · <a href='mailto:info@accavn.com'>info@accavn.com</a>" data-en="ACCA CONSULTING VIETNAM CO., LTD<br>Tax code: 0316119996<br>232 Nguyen Luong Bang, Tan My Ward, Ho Chi Minh City<br><a href='tel:+84938847699'>+84 938 847 699</a> · <a href='mailto:info@accavn.com'>info@accavn.com</a>"></address>
+        <address data-vi="CÔNG TY TNHH ACCA CONSULTING VIETNAM&lt;br&gt;MST: 0316119996&lt;br&gt;232 Nguyễn Lương Bằng, Phường Tân Mỹ, TP. Hồ Chí Minh&lt;br&gt;&lt;a href='tel:+84938847699'&gt;0938 847 699&lt;/a&gt; · &lt;a href='mailto:info@accavn.com'&gt;info@accavn.com&lt;/a&gt;" data-en="ACCA CONSULTING VIETNAM CO., LTD&lt;br&gt;Tax code: 0316119996&lt;br&gt;232 Nguyen Luong Bang, Tan My Ward, Ho Chi Minh City&lt;br&gt;&lt;a href='tel:+84938847699'&gt;+84 938 847 699&lt;/a&gt; · &lt;a href='mailto:info@accavn.com'&gt;info@accavn.com&lt;/a&gt;">CÔNG TY TNHH ACCA CONSULTING VIETNAM<br>MST: 0316119996<br>232 Nguyễn Lương Bằng, Phường Tân Mỹ, TP. Hồ Chí Minh<br><a href="tel:+84938847699">0938 847 699</a> · <a href="mailto:info@accavn.com">info@accavn.com</a></address>
       </div>
       <div class="f-col"><h5>Company</h5>
-        <a href="#/about" data-vi="Về chúng tôi" data-en="About us">About us</a>
-        <a href="#/about#team" data-vi="Đội ngũ" data-en="Our team">Our team</a>
-        <a href="#/careers" data-vi="Tuyển dụng" data-en="Careers">Careers</a>
-        <a href="#/contact" data-vi="Liên hệ" data-en="Contact">Contact</a>
+        <a href="/kt/ve-chung-toi/" data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</a>
+        <a href="/kt/ve-chung-toi/#team" data-vi="Đội ngũ" data-en="Our team">Đội ngũ</a>
+        <a href="/kt/tuyen-dung/" data-vi="Tuyển dụng" data-en="Careers">Tuyển dụng</a>
+        <a href="/kt/lien-he/" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
       </div>
-      <div class="f-col"><h5>Services</h5><div id="f-services"></div><a href="#/foreign-investors" data-vi="Nhà đầu tư nước ngoài" data-en="Foreign investors">Foreign investors</a></div>
+      <div class="f-col"><h5>Services</h5><div id="f-services"><a href="/kt/dich-vu-ke-toan/">Dịch vụ kế toán</a><a href="/kt/dich-vu-thue/">Dịch vụ thuế</a><a href="/kt/thanh-lap-doanh-nghiep/">Thành lập doanh nghiệp</a><a href="/kt/tu-van-phap-ly-doanh-nghiep/">Tư vấn pháp lý doanh nghiệp</a><a href="/kt/dich-vu-tinh-luong-bhxh/">Tiền lương &amp; Hành chính nhân sự</a><a href="/kt/tuan-thu-doanh-nghiep/">Tuân thủ doanh nghiệp</a></div><a href="/kt/nha-dau-tu-nuoc-ngoai/" data-vi="Nhà đầu tư nước ngoài" data-en="Foreign investors">Nhà đầu tư nước ngoài</a></div>
       <div class="f-col"><h5>Knowledge</h5>
-        <a href="#/insights">Insights</a>
-        <a href="#/resources" data-vi="Tài liệu" data-en="Resources">Resources</a>
-        <a href="#/resources#calendar" data-vi="Lịch thuế" data-en="Tax calendar">Tax calendar</a>
+        <a href="/kt/kien-thuc/">Insights</a>
+        <a href="/kt/tai-lieu/" data-vi="Tài liệu" data-en="Resources">Tài liệu</a>
+        <a href="/kt/tai-lieu/#calendar" data-vi="Lịch thuế" data-en="Tax calendar">Lịch thuế</a>
         <a href="#check">Business Health Check</a>
       </div>
       <div class="f-col"><h5>Legal</h5>
-        <a href="#/privacy" data-vi="Chính sách bảo mật" data-en="Privacy Policy">Privacy Policy</a>
-        <a href="#/terms" data-vi="Điều khoản" data-en="Terms">Terms</a>
-        <a href="#/disclaimer">Disclaimer</a>
+        <a href="/kt/chinh-sach-bao-mat/" data-vi="Chính sách bảo mật" data-en="Privacy Policy">Chính sách bảo mật</a>
+        <a href="/kt/dieu-khoan/" data-vi="Điều khoản" data-en="Terms">Điều khoản</a>
+        <a href="/kt/mien-tru-trach-nhiem/">Disclaimer</a>
       </div>
     </div>
-    <p class="f-indep" data-vi="ICCA Consulting là thương hiệu dịch vụ của CÔNG TY TNHH ACCA CONSULTING VIETNAM (MST 0316119996) — công ty TNHH độc lập được thành lập tại Việt Nam, không phải đại diện, chi nhánh, đối tác hay thành viên của bất kỳ tổ chức nghề nghiệp quốc tế nào có tên hoặc tên viết tắt tương tự." data-en="ICCA Consulting is a service brand of ACCA CONSULTING VIETNAM CO., LTD (tax code 0316119996) — an independent limited liability company established in Vietnam and is not a representative, branch, partner or member of any international professional body with a similar name or abbreviation."></p>
+    <p class="f-indep" data-vi="ICCA Consulting là thương hiệu dịch vụ của CÔNG TY TNHH ACCA CONSULTING VIETNAM (MST 0316119996) — công ty TNHH độc lập được thành lập tại Việt Nam, không phải đại diện, chi nhánh, đối tác hay thành viên của bất kỳ tổ chức nghề nghiệp quốc tế nào có tên hoặc tên viết tắt tương tự." data-en="ICCA Consulting is a service brand of ACCA CONSULTING VIETNAM CO., LTD (tax code 0316119996) — an independent limited liability company established in Vietnam and is not a representative, branch, partner or member of any international professional body with a similar name or abbreviation.">ICCA Consulting là thương hiệu dịch vụ của CÔNG TY TNHH ACCA CONSULTING VIETNAM (MST 0316119996) — công ty TNHH độc lập được thành lập tại Việt Nam, không phải đại diện, chi nhánh, đối tác hay thành viên của bất kỳ tổ chức nghề nghiệp quốc tế nào có tên hoặc tên viết tắt tương tự.</p>
     <div class="f-bottom"><span>© ICCA Consulting · Vận hành bởi CÔNG TY TNHH ACCA CONSULTING VIETNAM</span><span>Clarity. Compliance. Confidence.</span></div>
   </div>
 </footer>
 
+<div class="float-contact" aria-label="Liên hệ nhanh">
+  <a class="fc-zalo" href="https://zalo.me/0938847699" target="_blank" rel="noopener" data-vi="&lt;b&gt;Zalo&lt;/b&gt;&lt;span&gt;Tư vấn miễn phí&lt;/span&gt;" data-en="&lt;b&gt;Zalo&lt;/b&gt;&lt;span&gt;Free consultation&lt;/span&gt;"><b>Zalo</b><span>Tư vấn miễn phí</span></a>
+  <a class="fc-call" href="tel:+84938847699" data-vi="&lt;b&gt;Gọi&lt;/b&gt;&lt;span&gt;0938 847 699&lt;/span&gt;" data-en="&lt;b&gt;Call&lt;/b&gt;&lt;span&gt;+84 938 847 699&lt;/span&gt;"><b>Gọi</b><span>0938 847 699</span></a>
+</div>
 <a class="sticky-hc" href="#check">Business Health Check <span class="arr">→</span></a>
 <div class="m-bar">
   <a href="tel:+84938847699" data-vi="Gọi" data-en="Call">Gọi</a>
+  <a class="zl" href="https://zalo.me/0938847699" target="_blank" rel="noopener">Zalo</a>
   <a class="pri" href="#check" data-vi="Kiểm tra doanh nghiệp" data-en="Check your business">Kiểm tra doanh nghiệp</a>
 </div>
 
+<script>window.SEO_BASE="/kt/";</script>
 <script>
 /* =========================================================
    ICCA CONSULTING (icca.vn/kt) — Content (VI / EN)
@@ -1817,8 +2237,8 @@ SITE.deliverables = [
     <div class="form-grid">
       <div class="field"><label>${T("Họ và tên", "Full name")} <span class="req">*</span></label><input name="name" autocomplete="name" required><div class="msg">${T("Vui lòng nhập họ tên.", "Please enter your name.")}</div></div>
       <div class="field"><label>${T("Tên công ty", "Company name")}</label><input name="company" autocomplete="organization"></div>
-      <div class="field"><label>Email <span class="req">*</span></label><input name="email" type="email" autocomplete="email" required><div class="msg">${T("Vui lòng nhập email hợp lệ.", "Please enter a valid email.")}</div></div>
-      <div class="field"><label>${T("Điện thoại", "Phone")}</label><input name="phone" type="tel" autocomplete="tel"></div>
+      <div class="field"><label>${T("Điện thoại / Zalo", "Phone / Zalo")} <span class="req">*</span></label><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required><div class="msg">${T("Vui lòng nhập số điện thoại để chúng tôi liên hệ.", "Please enter a phone number.")}</div></div>
+      <div class="field"><label>Email</label><input name="email" type="email" autocomplete="email"></div>
       <div class="field"><label>${T("Dịch vụ quan tâm", "Service required")}</label>
         <select name="service">
           <option value="">${T("— Chọn —", "— Select —")}</option>
@@ -2192,7 +2612,7 @@ SITE.deliverables = [
     <section class="p-hero"><div class="grid-lines"></div><div class="wrap">
       ${crumbs([{ t: T("Dịch vụ", "Services"), href: "#/services" }, { t: L(s.name) }])}
       ${eyebrow(s.n + " — " + s.tag.vi, s.n + " — " + s.tag.en)}
-      <h1 class="rv">${L(s.h1)}</h1>
+      <h1 class="rv"><span class="h1-kw">${L(s.name)} ${T("tại TP.HCM", "in Ho Chi Minh City")}</span>${L(s.h1)}</h1>
       <p class="lead rv">${L(s.lead)}</p>
       <div class="btn-row rv">
         <a class="btn" href="#/contact?service=${s.slug}">${T("Nhận tư vấn", "Request a consultation")} ${arr}</a>
@@ -2559,8 +2979,39 @@ SITE.deliverables = [
     $("#f-services").innerHTML = S.services.map(s => `<a href="#/services/${s.slug}">${L(s.name)}</a>`).join("");
   }
 
+  /* ---------------- Clean URLs (SEO) ----------------
+     window.SEO_BASE (vd "/kt/") được gắn trong các trang tĩnh khi deploy → mỗi trang có địa chỉ riêng.
+     Bản 1 file (mở bằng nhấp đúp) không có SEO_BASE → dùng #/ như cũ. */
+  const BASE = window.SEO_BASE || "";
+  const ROUTES = { "": "", "services": "dich-vu", "services/accounting": "dich-vu-ke-toan", "services/tax": "dich-vu-thue",
+    "services/business-setup": "thanh-lap-doanh-nghiep", "services/corporate-legal": "tu-van-phap-ly-doanh-nghiep",
+    "services/payroll": "dich-vu-tinh-luong-bhxh", "services/compliance": "tuan-thu-doanh-nghiep",
+    "foreign-investors": "nha-dau-tu-nuoc-ngoai", "about": "ve-chung-toi", "industries": "khach-hang", "insights": "kien-thuc",
+    "resources": "tai-lieu", "contact": "lien-he", "privacy": "chinh-sach-bao-mat", "terms": "dieu-khoan",
+    "disclaimer": "mien-tru-trach-nhiem", "careers": "tuyen-dung" };
+  const toSlug = (r) => r in ROUTES ? ROUTES[r] : r.startsWith("insights/") ? "kien-thuc/" + r.slice(9) : null;
+  const fromSlug = (sl) => { for (const k in ROUTES) if (ROUTES[k] === sl) return k; return sl.startsWith("kien-thuc/") ? "insights/" + sl.slice(10) : sl; };
+  function toPath(href) { // "#/services/tax?x=1#faq" -> "/kt/dich-vu-thue/?x=1#faq"
+    let r = href.slice(2), anc = "", q = "";
+    const ai = r.indexOf("#"); if (ai > -1) { anc = r.slice(ai); r = r.slice(0, ai); }
+    const qi = r.indexOf("?"); if (qi > -1) { q = r.slice(qi); r = r.slice(0, qi); }
+    r = r.replace(/\/$/, ""); const sl = toSlug(r);
+    if (sl == null) return href;
+    return BASE + (sl ? sl + "/" : "") + q + anc;
+  }
+  window.ROUTE_PATHS = { ROUTES, toPath };
+  function go(hash) { if (BASE) location.href = toPath(hash); else location.hash = hash; }
+  function linkify(root) { if (!BASE) return; $$('a[href^="#/"]', root).forEach(a => a.setAttribute("href", toPath(a.getAttribute("href")))); }
+
   /* ---------------- Router ---------------- */
   function parse() {
+    if (BASE && !location.hash.startsWith("#/")) {
+      let rel = decodeURIComponent(location.pathname);
+      rel = rel.startsWith(BASE) ? rel.slice(BASE.length) : "";
+      rel = rel.replace(/index\.html$/, "").replace(/\/$/, "");
+      const route = fromSlug(rel);
+      return { parts: route.split("/").filter(Boolean), anchor: location.hash.slice(1), params: new URLSearchParams(location.search) };
+    }
     let h = location.hash || "#/";
     if (!h.startsWith("#/")) h = "#/";
     let path = h.slice(2), anchor = "", query = "";
@@ -2570,7 +3021,7 @@ SITE.deliverables = [
   }
 
   const SEO = {
-    home: [T("ICCA Consulting | Dịch vụ kế toán – thuế trọn gói cho doanh nghiệp", "ICCA Consulting | Accounting & Tax Services in Vietnam"), T("Dịch vụ kế toán, thuế, thành lập doanh nghiệp và tư vấn pháp lý doanh nghiệp tại TP.HCM cho SME, doanh nghiệp FDI và nhà đầu tư nước ngoài.", "Accounting, tax, business setup and corporate advisory in Ho Chi Minh City for SMEs, foreign-invested companies and investors in Vietnam.")]
+    home: [T("Dịch vụ kế toán trọn gói TP.HCM – Kê khai thuế, BCTC | ICCA Consulting", "Accounting & Tax Services in Ho Chi Minh City | ICCA Consulting"), T("Dịch vụ kế toán trọn gói tại TP.HCM: ghi sổ, kê khai thuế hằng tháng/quý, báo cáo tài chính, quyết toán thuế, lương – BHXH. Báo phí rõ ràng sau khi xem hồ sơ. Tư vấn qua Zalo 0938 847 699.", "Accounting and tax services in Ho Chi Minh City: bookkeeping, monthly/quarterly tax filing, financial statements, annual finalisation, payroll. Clear quotes after reviewing your records.")]
   };
 
   function render() {
@@ -2578,7 +3029,7 @@ SITE.deliverables = [
     const [a, b] = parts;
     let html, title, desc, nav = a || "home";
     switch (a) {
-      case undefined: html = P.home(); [title, desc] = [T("ICCA Consulting | Dịch vụ kế toán – thuế trọn gói cho doanh nghiệp", "ICCA Consulting | Accounting & Tax Services in Vietnam"), T("Dịch vụ kế toán, thuế, thành lập doanh nghiệp và tư vấn pháp lý doanh nghiệp tại TP.HCM cho SME, doanh nghiệp FDI và nhà đầu tư nước ngoài.", "Accounting, tax, business setup and corporate advisory in Ho Chi Minh City for SMEs, foreign-invested companies and investors in Vietnam.")]; break;
+      case undefined: html = P.home(); [title, desc] = [T("Dịch vụ kế toán trọn gói TP.HCM – Kê khai thuế, BCTC | ICCA Consulting", "Accounting & Tax Services in Ho Chi Minh City | ICCA Consulting"), T("Dịch vụ kế toán trọn gói tại TP.HCM: ghi sổ, kê khai thuế hằng tháng/quý, báo cáo tài chính, quyết toán thuế, lương – BHXH. Báo phí rõ ràng sau khi xem hồ sơ. Tư vấn qua Zalo 0938 847 699.", "Accounting and tax services in Ho Chi Minh City: bookkeeping, monthly/quarterly tax filing, financial statements, annual finalisation, payroll. Clear quotes after reviewing your records.")]; break;
       case "services":
         if (b) { const s = S.services.find(x => x.slug === b); html = P.service(b); if (s) { title = L(s.seo.title); desc = L(s.seo.desc); } }
         else { html = P.services(); title = T("Dịch vụ | ICCA Consulting", "Services | ICCA Consulting"); }
@@ -2599,6 +3050,7 @@ SITE.deliverables = [
       default: html = P.notFound(); title = "404 | ICCA Consulting";
     }
     app.innerHTML = html;
+    linkify(document);
     app.classList.remove("page-enter"); void app.offsetWidth; app.classList.add("page-enter");
     document.title = title || "ICCA Consulting";
     $('meta[name="description"]').setAttribute("content", desc || SEO.home[1]);
@@ -2634,10 +3086,10 @@ SITE.deliverables = [
     e.preventDefault();
     const id = href.slice(1);
     document.body.classList.remove("menu-open");
-    if (!scrollToId(id)) location.hash = "#/#" + id;
+    if (!scrollToId(id)) { if (BASE) location.href = BASE + "#" + id; else location.hash = "#/#" + id; }
   });
 
-  window.addEventListener("hashchange", render);
+  window.addEventListener("hashchange", () => { if (BASE && !window.SEO_PRERENDER && location.hash.startsWith("#/")) { location.replace(toPath(location.hash)); return; } if (!BASE || location.hash.startsWith("#/") || !location.hash) render(); });
 
   /* ---------------- Language ---------------- */
   $$(".lang button").forEach(b => b.addEventListener("click", () => {
@@ -2713,8 +3165,8 @@ SITE.deliverables = [
       if (t.dataset.hc === "start") { hcState.step = 0; drawHc(box); return; }
       if (t.dataset.hc === "back") { hcState.step = Math.max(-1, hcState.step - 1); drawHc(box); return; }
       if (t.dataset.hc === "restart") { hcState.step = -1; hcState.answers = {}; drawHc(box); scrollToId("check"); return; }
-      if (t.dataset.hc === "consult") { store.set("icca-hc", hcSummary()); location.hash = "#/contact?from=hc"; return; }
-      if (t.dataset.hc === "checklist") { location.hash = "#/resources"; return; }
+      if (t.dataset.hc === "consult") { store.set("icca-hc", hcSummary()); go("#/contact?from=hc"); return; }
+      if (t.dataset.hc === "checklist") { go("#/resources"); return; }
       if (t.classList.contains("hc-opt")) {
         const q = hcQuestions()[hcState.step];
         hcState.answers[q.id] = +t.dataset.i;
@@ -2836,6 +3288,19 @@ SITE.deliverables = [
     if (kind === "resources") data.res = $$('input[name="res"]:checked').map(x => x.value).join(",");
     if (FORM_ENDPOINT) { try { await fetch(FORM_ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) }); } catch (e) {} }
   }
+  function zaloUrl() { return "https://zalo.me/" + S.company.phone.replace(/\D/g, ""); }
+  window.zaloUrl = zaloUrl;
+  function leadText(form) {
+    const lines = [];
+    $$("input, select, textarea", form).forEach(el => {
+      if (!el.name || el.type === "checkbox" || el.type === "hidden" || el.type === "submit") return;
+      const v = el.tagName === "SELECT" ? (el.selectedIndex > 0 ? el.options[el.selectedIndex].text : "") : el.value.trim();
+      if (!v) return;
+      const f = el.closest(".field"), lb = f && f.querySelector("label");
+      lines.push((lb ? lb.innerText.replace(/\*/g, "").trim() : el.name) + ": " + v);
+    });
+    return T("Yêu cầu tư vấn (icca.vn/kt)", "Enquiry (icca.vn/kt)") + "\n" + lines.join("\n");
+  }
   function mountForms(params) {
     $$("form.enquiry").forEach(form => {
       const svc = params.get("service"), inv = params.get("inv");
@@ -2846,7 +3311,12 @@ SITE.deliverables = [
         e.preventDefault();
         if (!validate(form)) { const first = $(".err input, .err textarea, .err select", form); if (first) first.focus(); return; }
         await send(form, "enquiry");
-        form.innerHTML = `<div class="form-done"><div class="mark">✓</div><h3>${T("Cảm ơn bạn.", "Thank you.")}</h3><p class="lead mt-s">${T("Đội ngũ của chúng tôi sẽ xem xét yêu cầu và liên hệ với bạn trong thời gian sớm nhất.", "Our team will review your enquiry and contact you shortly.")}</p><p class="muted small">${T("Trong lúc chờ, bạn có thể làm Business Health Check hoặc đọc các bài viết chuyên môn.", "Meanwhile, you can take the Business Health Check or read our insights.")}</p><div class="btn-row mt-s"><a class="link" href="#/insights">Insights <span class="arr">→</span></a></div></div>`;
+        const msg = leadText(form);
+        try { navigator.clipboard && navigator.clipboard.writeText(msg).catch(() => {}); } catch (err) {}
+        const mail = "mailto:" + S.company.email + "?subject=" + encodeURIComponent(T("Yêu cầu tư vấn từ icca.vn/kt", "Enquiry from icca.vn/kt")) + "&body=" + encodeURIComponent(msg);
+        form.innerHTML = `<div class="form-done"><div class="mark">✓</div><h3>${T("Còn 1 bước: bấm gửi cho chúng tôi", "One last step: send it to us")}</h3><p class="lead mt-s">${T("Nội dung yêu cầu đã được soạn sẵn (và đã sao chép). Bấm Zalo hoặc Email để gửi — chuyên viên sẽ phản hồi trong giờ làm việc.", "Your enquiry is ready (and copied). Tap Zalo or Email to send it — we reply during business hours.")}</p>
+          <div class="btn-row mt-s"><a class="btn" href="${zaloUrl()}" target="_blank" rel="noopener">${T("Gửi qua Zalo", "Send via Zalo")}</a><a class="btn ghost" href="${mail}">${T("Gửi qua Email", "Send via email")}</a><a class="btn ghost" href="tel:${S.company.phoneIntl}">${T("Gọi", "Call")} ${S.company.phone}</a></div>
+          <textarea class="lead-copy" readonly rows="6">${msg.replace(/</g, "&lt;")}</textarea><p class="muted small">${T("Trong lúc chờ, bạn có thể làm Business Health Check hoặc đọc các bài viết chuyên môn.", "Meanwhile, you can take the Business Health Check or read our insights.")}</p><div class="btn-row mt-s"><a class="link" href="#/insights">Insights <span class="arr">→</span></a></div></div>`;
       });
     });
     $$("form.lead-form").forEach(form => {
@@ -2867,5 +3337,6 @@ SITE.deliverables = [
 })();
 
 </script>
-</body>
-</html>
+
+
+</body></html>

@@ -1,5 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://icca.vn/</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://icca.vn/kt/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://icca.vn/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://icca.vn/kt/dich-vu/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://icca.vn/kt/dich-vu-ke-toan/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://icca.vn/kt/dich-vu-thue/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://icca.vn/kt/thanh-lap-doanh-nghiep/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://icca.vn/kt/tu-van-phap-ly-doanh-nghiep/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/dich-vu-tinh-luong-bhxh/</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://icca.vn/kt/tuan-thu-doanh-nghiep/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/nha-dau-tu-nuoc-ngoai/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/ve-chung-toi/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/khach-hang/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/kien-thuc/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/kien-thuc/monthly-tax-checklist/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/kien-thuc/foreign-investors-before-setup/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/kien-thuc/vat-cit-pit-guide/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/kien-thuc/accounting-after-establishment/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/kien-thuc/compliance-risks-sme/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/tai-lieu/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/lien-he/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/chinh-sach-bao-mat/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/dieu-khoan/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/mien-tru-trach-nhiem/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://icca.vn/kt/tuyen-dung/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
