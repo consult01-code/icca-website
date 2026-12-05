@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vào học | ICCA Academy</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#06122A">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050d1f;--card:#0e1d38;--card2:#12264a;--line:rgba(140,180,255,.16);--cyan:#38E1FF;--gold:#F5C451;--ink:#eef4ff;--mut:#9fb0cc;--green:#34d399;--red:#f87171}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;font-family:"Be Vietnam Pro","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;
+ -webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(800px 460px at 85% -5%,rgba(56,225,255,.16),transparent 60%),
+ linear-gradient(rgba(56,225,255,.04) 1px,transparent 1px) 0 0/56px 56px,
+ linear-gradient(90deg,rgba(56,225,255,.04) 1px,transparent 1px) 0 0/56px 56px,var(--bg)}
+input{-webkit-user-select:text;user-select:text}
+a{color:var(--cyan)}
+header{position:sticky;top:0;z-index:20;background:rgba(5,13,31,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .in{max-width:1280px;margin:0 auto;padding:0 18px;height:60px;display:flex;align-items:center;gap:12px}
+.logo{width:38px;height:38px;border-radius:50%;border:2px solid var(--cyan);display:grid;place-items:center;font-weight:800;font-size:11px;box-shadow:0 0 12px rgba(56,225,255,.4)}
+.brand{font-weight:800}
+.sp{flex:1}
+.who{font-size:14px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:40vw}
+.lnk{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:7px 14px;font:600 13px inherit;font-family:inherit;cursor:pointer}
+.lnk:hover{border-color:var(--cyan)}
+/* auth */
+.auth{min-height:calc(100vh - 60px);display:grid;place-items:center;padding:30px 16px}
+.box{width:100%;max-width:420px;background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:22px;padding:30px 28px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.kh{color:var(--gold);font-weight:800;letter-spacing:.3em;font-size:13px}
+h1{margin:6px 0 4px;font-size:26px;line-height:1.25}
+.sub{color:var(--mut);margin:0 0 20px;font-size:15px}
+label{display:block;font-size:14px;font-weight:600;margin:0 0 14px}
+label input{display:block;width:100%;margin-top:6px;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:#081530;color:var(--ink);font:500 16px inherit;font-family:inherit}
+label input:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 0 3px rgba(56,225,255,.18)}
+.pin{letter-spacing:.5em;font-size:22px!important;text-align:center}
+.btn{display:block;width:100%;border:0;border-radius:999px;padding:14px 18px;font:800 16px inherit;font-family:inherit;cursor:pointer;background:linear-gradient(90deg,var(--gold),#ffe08a);color:#0B1F3A;box-shadow:0 0 24px rgba(245,196,81,.35)}
+.btn:disabled{opacity:.6;cursor:wait}
+.msg{min-height:22px;font-size:14px;margin:4px 0 10px}
+.msg.err{color:var(--red)}.msg.ok{color:var(--green)}
+.alt{display:flex;justify-content:space-between;margin-top:16px;font-size:14px}
+.alt button{background:none;border:0;color:var(--cyan);font:600 14px inherit;font-family:inherit;cursor:pointer;padding:0}
+.demo{margin-top:16px;padding:10px 12px;border-radius:10px;background:rgba(245,196,81,.1);border:1px dashed rgba(245,196,81,.5);font-size:13px;color:#ffe9b0}
+/* học */
+.app{max-width:1280px;margin:0 auto;padding:18px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px}
+.stage{min-width:0}
+.player{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000;border:1px solid var(--line);box-shadow:0 0 40px rgba(56,225,255,.12)}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:var(--mut);background:radial-gradient(circle at 50% 40%,#12264a,#050d1f)}
+.ph b{display:block;color:var(--ink);font-size:20px;margin-bottom:6px}
+.wm{position:absolute;z-index:3;pointer-events:none;font-size:13px;font-weight:700;color:rgba(255,255,255,.28);text-shadow:0 0 2px rgba(0,0,0,.6);white-space:nowrap;transition:top 1.2s,left 1.2s}
+.shield{position:absolute;inset:0;z-index:4;display:none;place-items:center;background:rgba(5,13,31,.96);color:var(--mut);text-align:center;padding:20px;font-weight:600}
+.shield.on{display:grid}
+.ltitle{margin:16px 0 4px;font-size:22px;line-height:1.3}
+.lmeta{color:var(--mut);font-size:14px;margin:0 0 10px}
+.ldesc{color:#cfd9ee;font-size:15px;margin:0 0 12px;white-space:pre-line}
+.nav{display:flex;gap:10px;flex-wrap:wrap}
+.nav button,.nav a{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:9px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer;text-decoration:none}
+.nav button:disabled{opacity:.4;cursor:default}
+.nav .done{border-color:var(--green);color:var(--green)}
+aside{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;align-self:start;position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto}
+aside h2{font-size:15px;margin:0 0 4px}
+.prog{height:6px;border-radius:9px;background:#081530;overflow:hidden;margin:8px 0 4px}
+.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan),var(--green));width:0;transition:width .4s}
+.ptxt{font-size:12px;color:var(--mut);margin-bottom:10px}
+.ls{list-style:none;margin:0;padding:0}
+.ls li button{width:100%;text-align:left;display:flex;gap:10px;align-items:flex-start;background:none;border:1px solid transparent;border-radius:12px;padding:10px;color:var(--ink);font:500 14px inherit;font-family:inherit;cursor:pointer}
+.ls li button:hover{background:rgba(255,255,255,.04)}
+.ls li button.cur{background:rgba(56,225,255,.1);border-color:rgba(56,225,255,.35)}
+.ls .n{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:800}
+.ls .seen .n{background:var(--green);border-color:var(--green);color:#04121f}
+.ls small{display:block;color:var(--mut);font-size:12px}
+.ctitle{font-size:12px;letter-spacing:.2em;color:var(--gold);font-weight:800;margin:14px 0 6px}
+.note{font-size:12px;color:var(--mut);margin-top:14px;line-height:1.5}
+dialog{border:1px solid var(--line);border-radius:18px;background:var(--card2);color:var(--ink);padding:24px;max-width:380px;width:92%}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+@media (max-width:900px){.app{grid-template-columns:1fr}aside{position:static;max-height:none}.who{display:none}}
+@media print{body{display:none!important}}
+</style>
+</head>
+<body oncontextmenu="return false">
+<header><div class="in">
+  <div class="logo">ICCA</div><div class="brand">ICCA Academy</div>
+  <div class="sp"></div>
+  <span class="who" id="who"></span>
+  <button class="lnk" id="pwBtn" hidden>Đổi mật khẩu</button>
+  <button class="lnk" id="outBtn" hidden>Đăng xuất</button>
+</div></header>
+
+<!-- ĐĂNG NHẬP -->
+<main class="auth" id="vLogin" hidden>
+  <div class="box">
+    <div class="kh">KHU HỌC VIÊN</div>
+    <h1>Đăng nhập vào học</h1>
+    <p class="sub">Dùng email và mật khẩu 6 số trong thư ICCA Academy đã gửi.</p>
+    <form id="fLogin" novalidate>
+      <label>Email (tên đăng nhập)<input name="email" type="email" autocomplete="username" required placeholder="ban@email.com"></label>
+      <label>Mật khẩu<input name="pass" class="pin" type="password" autocomplete="current-password" inputmode="numeric" maxlength="32" required placeholder="••••••"></label>
+      <p class="msg" id="mLogin" role="alert"></p>
+      <button class="btn" type="submit">Vào học ›</button>
+    </form>
+    <div class="alt"><button type="button" id="toForgot">Quên mật khẩu?</button><a href="https://zalo.me/0938847699" target="_blank" rel="noopener">Cần hỗ trợ</a></div>
+    <div class="demo" id="demoNote" hidden>Chế độ xem thử (chưa nối máy chủ): đăng nhập bằng <b>demo@icca.vn</b> / <b>123456</b>.</div>
+  </div>
+</main>
+
+<!-- QUÊN MẬT KHẨU -->
+<main class="auth" id="vForgot" hidden>
+  <div class="box">
+    <div class="kh">KHU HỌC VIÊN</div>
+    <h1>Lấy lại mật khẩu</h1>
+    <p class="sub">Nhập email đã đăng ký. Nếu email có tài khoản, ICCA Academy sẽ gửi mật khẩu mới trong vài phút.</p>
+    <form id="fForgot" novalidate>
+      <label>Email<input name="email" type="email" autocomplete="email" required placeholder="ban@email.com"></label>
+      <p class="msg" id="mForgot" role="alert"></p>
+      <button class="btn" type="submit">Gửi mật khẩu mới</button>
+    </form>
+    <div class="alt"><button type="button" id="toLogin">← Quay lại đăng nhập</button></div>
+  </div>
+</main>
+
+<!-- HỌC -->
+<div class="app" id="vLearn" hidden>
+  <section class="stage">
+    <div class="player" id="player">
+      <div class="ph" id="ph"><div><b>Chọn một bài học</b>Danh sách bài ở bên cạnh.</div></div>
+      <div class="wm" id="wm"></div>
+      <div class="shield" id="shield">Video tạm ẩn khi cửa sổ không được chọn.<br>Bấm vào đây để học tiếp.</div>
+    </div>
+    <h1 class="ltitle" id="lTitle"></h1>
+    <p class="lmeta" id="lMeta"></p>
+    <p class="ldesc" id="lDesc"></p>
+    <div class="nav">
+      <button id="prev" type="button">‹ Bài trước</button>
+      <button id="mark" type="button">Đánh dấu đã học</button>
+      <a id="doc" target="_blank" rel="noopener" hidden>Tài liệu bài này</a>
+      <button id="next" type="button">Bài tiếp ›</button>
+    </div>
+  </section>
+  <aside>
+    <h2 id="cName"></h2>
+    <div class="prog"><i id="pBar"></i></div>
+    <div class="ptxt" id="pTxt"></div>
+    <div id="list"></div>
+    <p class="note">Khoá học chỉ xem trực tiếp trên trang này, không tải về. Video gắn thông tin người học; vui lòng không chia sẻ tài khoản hay quay lại nội dung. Mỗi tài khoản dùng tối đa 2 thiết bị.</p>
+  </aside>
+</div>
+
+<dialog id="dPw">
+  <form id="fPw" novalidate>
+    <h1 style="font-size:20px;margin:0 0 14px">Đổi mật khẩu</h1>
+    <label>Mật khẩu hiện tại<input name="oldPass" type="password" autocomplete="current-password" required></label>
+    <label>Mật khẩu mới (ít nhất 6 ký tự)<input name="newPass" type="password" autocomplete="new-password" minlength="6" required></label>
+    <p class="msg" id="mPw" role="alert"></p>
+    <button class="btn" type="submit">Lưu mật khẩu mới</button>
+    <div class="alt"><button type="button" id="pwClose">Đóng</button></div>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  "use strict";
+  /* ===== CẤU HÌNH — dán URL Web App Apps Script (HocVien.gs) vào đây ===== */
+  var API = "";            // để trống = chế độ xem thử
+  // xem thử chỉ chạy trên máy (localhost) hoặc khi thêm ?demo=1 vào link
+  var DEMO = !API && (/^(localhost|127\.0\.0\.1)$/.test(location.hostname) || /[?&]demo=1/.test(location.search));
+
+  var $ = function(id){ return document.getElementById(id); };
+  var TK = "icca_hv_token", data = null, flat = [], cur = -1;
+
+  function call(body){
+    if (DEMO) return demo(body);
+    if (!API) return Promise.resolve(body.action === "lessons" ? { ok:false, error:"het_phien" } : { ok:false, error:"Khu học viên đang hoàn tất cài đặt. Anh chị nhắn Zalo 0938 847 699 để được hỗ trợ vào học." });
+    return fetch(API, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" }, body:JSON.stringify(body) })
+      .then(function(r){ return r.json(); });
+  }
+  function show(v){ ["vLogin","vForgot","vLearn"].forEach(function(x){ $(x).hidden = x !== v; });
+    var inApp = v === "vLearn"; $("pwBtn").hidden = !inApp; $("outBtn").hidden = !inApp; if (!inApp) $("who").textContent = ""; }
+  function msg(el, t, ok){ el.textContent = t || ""; el.className = "msg " + (ok ? "ok" : "err"); }
+
+  /* ---------- đăng nhập ---------- */
+  $("fLogin").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = e.target, email = f.email.value.trim().toLowerCase(), pass = f.pass.value.trim();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return msg($("mLogin"), "Email chưa đúng định dạng.");
+    if (!pass) return msg($("mLogin"), "Nhập mật khẩu.");
+    var b = f.querySelector("button"); b.disabled = true; msg($("mLogin"), "Đang kiểm tra…", true);
+    call({ action:"login", email:email, pass:pass, ua:navigator.userAgent }).then(function(r){
+      b.disabled = false;
+      if (!r.ok) return msg($("mLogin"), r.error || "Không đăng nhập được.");
+      localStorage.setItem(TK, r.token); f.reset(); msg($("mLogin"), ""); load();
+    }).catch(function(){ b.disabled = false; msg($("mLogin"), "Mất kết nối, thử lại sau ít phút."); });
+  });
+  $("toForgot").onclick = function(){ show("vForgot"); };
+  $("toLogin").onclick = function(){ show("vLogin"); };
+  $("fForgot").addEventListener("submit", function(e){
+    e.preventDefault();
+    var email = e.target.email.value.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return msg($("mForgot"), "Email chưa đúng định dạng.");
+    var b = e.target.querySelector("button"); b.disabled = true;
+    call({ action:"reset", email:email }).then(function(){
+      b.disabled = false; msg($("mForgot"), "Nếu email này đã đăng ký, mật khẩu mới đang được gửi. Kiểm tra cả hộp thư Spam/Quảng cáo.", true);
+    }).catch(function(){ b.disabled = false; msg($("mForgot"), "Mất kết nối, thử lại sau."); });
+  });
+  $("outBtn").onclick = function(){
+    var t = localStorage.getItem(TK); localStorage.removeItem(TK);
+    if (t) call({ action:"logout", token:t }).catch(function(){});
+    setPlayer(null); show("vLogin");
+  };
+
+  /* ---------- đổi mật khẩu ---------- */
+  $("pwBtn").onclick = function(){ msg($("mPw"), ""); $("fPw").reset(); $("dPw").showModal(); };
+  $("pwClose").onclick = function(){ $("dPw").close(); };
+  $("fPw").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = e.target;
+    if (f.newPass.value.length < 6) return msg($("mPw"), "Mật khẩu mới cần ít nhất 6 ký tự.");
+    call({ action:"changepw", token:localStorage.getItem(TK), oldPass:f.oldPass.value, newPass:f.newPass.value }).then(function(r){
+      if (r.error === "het_phien") return expired();
+      if (!r.ok) return msg($("mPw"), r.error || "Chưa đổi được.");
+      msg($("mPw"), "Đã đổi mật khẩu.", true); setTimeout(function(){ $("dPw").close(); }, 900);
+    });
+  });
+
+  /* ---------- tải bài học ---------- */
+  function expired(){ localStorage.removeItem(TK); setPlayer(null); show("vLogin");
+    msg($("mLogin"), "Phiên đăng nhập đã hết hoặc tài khoản vừa đăng nhập trên thiết bị khác. Vui lòng đăng nhập lại."); }
+  function load(){
+    var t = localStorage.getItem(TK);
+    if (!t) return show("vLogin");
+    call({ action:"lessons", token:t }).then(function(r){
+      if (!r.ok) return expired();
+      data = r; flat = [];
+      r.khoa.forEach(function(k){ k.bai.forEach(function(b){ b._k = k.ma_khoa; b._id = k.ma_khoa + "-" + b.stt; flat.push(b); }); });
+      $("who").textContent = (r.ten ? r.ten + " · " : "") + r.email;
+      $("cName").textContent = r.khoa.length === 1 ? r.khoa[0].ten_khoa : "Khoá học của bạn";
+      $("wm").textContent = r.email + (r.sdt ? " · " + r.sdt : "");
+      renderList(); show("vLearn");
+      var last = localStorage.getItem("icca_last_" + r.email), i = flat.findIndex(function(b){ return b._id === last; });
+      open(i >= 0 ? i : 0);
+    }).catch(function(){ show("vLogin"); msg($("mLogin"), "Mất kết nối, tải lại trang sau ít phút."); });
+  }
+  function seenKey(){ return "icca_seen_" + (data ? data.email : ""); }
+  function seen(){ try { return JSON.parse(localStorage.getItem(seenKey()) || "{}"); } catch(_) { return {}; } }
+  function renderList(){
+    var s = seen(), html = "", n = 0;
+    data.khoa.forEach(function(k){
+      if (data.khoa.length > 1) html += '<div class="ctitle">' + esc(k.ten_khoa) + '</div>';
+      html += '<ul class="ls">';
+      k.bai.forEach(function(b){
+        var i = flat.indexOf(b); if (s[b._id]) n++;
+        html += '<li class="' + (s[b._id] ? "seen" : "") + '"><button type="button" data-i="' + i + '" class="' + (i === cur ? "cur" : "") + '">' +
+          '<span class="n">' + (s[b._id] ? "✓" : esc(b.stt)) + '</span><span>' + esc(b.tieu_de) +
+          '<small>' + (b.src ? (b.thoi_luong ? esc(b.thoi_luong) : "Video") : "Sắp ra mắt") + '</small></span></button></li>';
+      });
+      html += '</ul>';
+    });
+    $("list").innerHTML = html;
+    var pct = flat.length ? Math.round(n * 100 / flat.length) : 0;
+    $("pBar").style.width = pct + "%"; $("pTxt").textContent = "Đã học " + n + "/" + flat.length + " bài (" + pct + "%)";
+  }
+  $("list").addEventListener("click", function(e){ var b = e.target.closest("[data-i]"); if (b) open(+b.dataset.i); });
+  function open(i){
+    if (i < 0 || i >= flat.length) return;
+    cur = i; var b = flat[i];
+    localStorage.setItem("icca_last_" + data.email, b._id);
+    $("lTitle").textContent = b.tieu_de;
+    $("lMeta").textContent = "Bài " + (i + 1) + "/" + flat.length + (b.thoi_luong ? " · " + b.thoi_luong : "");
+    $("lDesc").textContent = b.mo_ta || "";
+    $("doc").hidden = !b.tai_lieu; if (b.tai_lieu) $("doc").href = b.tai_lieu;
+    $("prev").disabled = i === 0; $("next").disabled = i === flat.length - 1;
+    var s = seen(); $("mark").textContent = s[b._id] ? "✓ Đã học" : "Đánh dấu đã học"; $("mark").className = s[b._id] ? "done" : "";
+    setPlayer(b); renderList();
+    if (innerWidth <= 900) $("player").scrollIntoView({ behavior:"smooth", block:"start" });
+  }
+  function setPlayer(b){
+    var p = $("player"), old = p.querySelector("iframe"); if (old) old.remove();
+    if (b && b.src) {
+      $("ph").hidden = true;
+      var f = document.createElement("iframe");
+      f.src = b.src; f.loading = "lazy"; f.referrerPolicy = "origin";
+      f.allow = "accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.setAttribute("allowfullscreen", ""); p.insertBefore(f, $("wm"));
+    } else {
+      $("ph").hidden = false;
+      $("ph").innerHTML = b ? '<div><b>Bài này sắp ra mắt</b>ICCA Academy sẽ báo qua email khi video được đăng.</div>' : '<div><b>Chọn một bài học</b>Danh sách bài ở bên cạnh.</div>';
+    }
+  }
+  $("prev").onclick = function(){ open(cur - 1); };
+  $("next").onclick = function(){ open(cur + 1); };
+  $("mark").onclick = function(){
+    var s = seen(), id = flat[cur]._id; if (s[id]) delete s[id]; else s[id] = Date.now();
+    localStorage.setItem(seenKey(), JSON.stringify(s)); open(cur);
+  };
+
+  /* ---------- bảo vệ nội dung ---------- */
+  // chữ chìm (email + SĐT) đổi chỗ liên tục để mọi bản quay đều truy được người quay
+  setInterval(function(){ var w = $("wm"); w.style.left = (5 + Math.random() * 60) + "%"; w.style.top = (6 + Math.random() * 80) + "%"; }, 7000);
+  // rời cửa sổ (công cụ cắt màn hình, chuyển ứng dụng) → che video
+  window.addEventListener("blur", function(){ if (!$("vLearn").hidden) $("shield").classList.add("on"); });
+  $("shield").addEventListener("click", function(){ $("shield").classList.remove("on"); });
+  document.addEventListener("keydown", function(e){
+    var k = (e.key || "").toLowerCase();
+    if (k === "printscreen" || k === "f12" || ((e.ctrlKey || e.metaKey) && ["s","u","p"].indexOf(k) >= 0) ||
+        ((e.ctrlKey || e.metaKey) && e.shiftKey && ["i","j","c","s"].indexOf(k) >= 0)) {
+      e.preventDefault(); $("shield").classList.add("on");
+      try { navigator.clipboard.writeText(""); } catch(_){}
+    }
+  });
+  document.addEventListener("dragstart", function(e){ e.preventDefault(); });
+
+  function esc(s){ return String(s == null ? "" : s).replace(/[&<>"]/g, function(c){ return { "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;" }[c]; }); }
+
+  /* ---------- chế độ xem thử ---------- */
+  function demo(b){
+    var titles = ["Tư duy AI cho kế toán & quy tắc bảo mật dữ liệu","AI đọc hoá đơn, sao kê, chứng từ ra Excel","Excel + AI: đối chiếu, tìm chênh lệch tự động","Thuế 2026: tra cứu có căn cứ, soát tờ khai","BCTC & báo cáo quản trị cho chủ doanh nghiệp","Soạn công văn, giải trình, email chuẩn trong vài phút","Tự động hoá việc lặp lại","Đội trợ lý AI của riêng bạn"];
+    var r;
+    if (b.action === "login") r = (b.email === "demo@icca.vn" && b.pass === "123456") ? { ok:true, token:"demo" } : { ok:false, error:"Email hoặc mật khẩu chưa đúng." };
+    else if (b.action === "lessons") r = b.token === "demo" ? { ok:true, ten:"Học viên xem thử", email:"demo@icca.vn", sdt:"0900000000",
+      khoa:[{ ma_khoa:"AIKT", ten_khoa:"AI Thực Chiến Dành Cho Kế Toán", bai:titles.map(function(t, i){ return { stt:i+1, tieu_de:"Buổi " + (i+1) + ": " + t, thoi_luong:"", mo_ta:"", tai_lieu:"", src:"" }; }) }] } : { ok:false, error:"het_phien" };
+    else r = { ok:true };
+    return new Promise(function(res){ setTimeout(function(){ res(r); }, 350); });
+  }
+  if (DEMO) $("demoNote").hidden = false;
+  load();
+})();
+</script>
+</body>
+</html>
