@@ -45,7 +45,7 @@ h1 .hl{color:var(--cyan)}.nw{white-space:nowrap}
 .cover{aspect-ratio:1200/457;background:#081530 center/cover no-repeat;position:relative}
 .cover.alt{display:grid;place-items:center;text-align:center;padding:16px;background:linear-gradient(135deg,#0E4D3C,#06261E)}
 .cover.alt div{font-weight:900;font-size:24px;line-height:1.2}.cover.alt small{display:block;color:var(--gold);font-size:12px;letter-spacing:.3em;margin-bottom:6px}
-.tag{position:absolute;top:12px;left:12px;background:var(--gold);color:#0B1F3A;font-weight:800;font-size:12px;border-radius:999px;padding:4px 12px}
+.tag{position:absolute;top:10px;right:10px;background:var(--gold);color:#0B1F3A;font-weight:800;font-size:12px;border-radius:999px;padding:4px 12px}
 .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
 .lbl{color:var(--gold);font-weight:800;letter-spacing:.25em;font-size:11px}
 .c h2{font-size:21px;line-height:1.3;margin:4px 0 6px}
@@ -95,10 +95,12 @@ footer a{color:var(--cyan)}
      price/oldPrice: số tiền; oldPrice = 0 nếu không giảm giá
      hot: true = khoá nổi bật; soon: true = sắp ra mắt (không bán) */
   var COURSES = [
-    { url:"ai-ke-toan/", label:"KHOÁ HỌC", name:"AI Thực Chiến Dành Cho Kế Toán", tagline:"Tăng tốc công việc x100. AI đọc hoá đơn ra Excel, đối chiếu sao kê, tra thuế 2026 có căn cứ, tự động hoá việc lặp lại.",
+    { url:"ai-ke-toan/", label:"KHOÁ HỌC", name:"AI Thực Chiến Dành Cho Kế\u00a0Toán", tagline:"Tăng tốc công việc x100. AI đọc hoá đơn ra Excel, đối chiếu sao kê, tra thuế 2026 có căn cứ, tự động hoá việc lặp lại.",
       meta:["8 buổi","Thực hành chứng từ thật","Không cần lập trình"], price:999000, oldPrice:2999000, img:"ai-ke-toan/anh-bia.jpg", tag:"Ưu đãi khai giảng", hot:true },
-    { url:"khong-so-thue/", label:"KHOÁ HỌC", name:"Chủ Doanh Nghiệp Không Sợ Thuế", tagline:"Hiểu thuế và kế toán đủ để không bị phạt, không bị qua mặt, mà không cần thành kế toán.",
-      meta:["7 buổi online","Dành cho chủ doanh nghiệp"], price:1900000, oldPrice:0, img:"", cover:"KHÔNG SỢ THUẾ" }
+    { url:"ai-chu-doanh-nghiep/", label:"KHOÁ HỌC", name:"AI Thực Chiến Dành Cho Chủ Doanh\u00a0Nghiệp", tagline:"Hiểu số nhanh, quyết chắc hơn. Dùng AI đọc báo cáo tài chính, hỏi thuế có căn cứ, bán hàng, viết quy trình, dựng đội trợ lý AI.",
+      meta:["6 buổi","Cho chủ DN, giám đốc","Không cần biết kế toán"], price:1999000, oldPrice:4999000, img:"ai-chu-doanh-nghiep/anh-bia.jpg", tag:"Mới" },
+    { url:"ai-co-ban/", label:"KHOÁ HỌC", name:"AI Cơ Bản Cho Người\u00a0Mới", tagline:"Giải ngố AI cho kế toán. Bắt đầu từ số 0: hiểu AI, biết cách hỏi, an toàn dữ liệu, giao ngay 10 việc hằng ngày cho AI.",
+      meta:["5 buổi ngắn","Từ con số 0"], price:299000, oldPrice:999000, img:"ai-co-ban/anh-bia.jpg", tag:"Cho người mới" }
   ];
 
   function money(n){ return Math.round(n).toLocaleString("vi-VN") + "đ"; }
