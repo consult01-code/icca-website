@@ -414,7 +414,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:13px;padding:
   var src = qs.get("utm_source") || qs.get("src") || "web";
   var RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
   function money(n){ return Math.round(n).toLocaleString("vi-VN") + "đ"; }
-  function short(n){ return n < 1e6 ? Math.round(n/1000) + "K" : (n/1e6).toLocaleString("vi-VN") + "tr"; }
+  function short(n){ return Math.round(n/1000).toLocaleString("vi-VN") + "K"; }
   function fold(s){ return String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D"); }
 
   var off = COURSE.oldPrice > COURSE.price ? Math.round((1 - COURSE.price/COURSE.oldPrice)*100) : 0;
