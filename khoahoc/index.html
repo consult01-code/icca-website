@@ -59,6 +59,42 @@ h1 .hl{color:var(--cyan)}.nw{white-space:nowrap}
 .go{background:linear-gradient(90deg,var(--gold),#ffe08a);color:#0B1F3A;font-weight:800;border-radius:999px;padding:10px 18px;font-size:14px;white-space:nowrap}
 .c.soon{opacity:.9;border-style:dashed}
 .c.soon .go{background:none;border:1px solid var(--line);color:var(--ink)}
+/* ===== mua nhiều khoá ===== */
+.bundle{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid rgba(245,196,81,.45);border-radius:24px;padding:28px 26px;margin:0 0 70px}
+.bundle h2{font-size:clamp(24px,3.4vw,32px);margin:6px 0 6px;line-height:1.25}
+.bundle .sub{color:var(--mut);margin:0 0 16px}
+.tiers{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.tiers li{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13.5px;font-weight:600;color:#cfd9ee;transition:all .2s}
+.tiers li b{color:var(--gold)}
+.tiers li.on{background:var(--gold);color:#0B1F3A;border-color:var(--gold)}.tiers li.on b{color:#0B1F3A}
+.combos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px;margin:0 0 20px}
+.cb{text-align:left;background:rgba(56,225,255,.05);border:1px solid var(--line);border-radius:16px;padding:14px 16px;color:var(--ink);font:inherit;cursor:pointer;transition:border-color .2s,background .2s}
+.cb:hover,.cb.on{border-color:var(--cyan);background:rgba(56,225,255,.12)}
+.cb b{display:block;font-size:16px}.cb small{display:block;color:var(--mut);font-size:12.5px;margin:2px 0 6px}
+.cb .p{color:var(--gold);font-weight:900;font-size:19px}.cb s{color:var(--mut);font-size:13px;margin-left:6px}
+.picks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:8px;margin:0 0 18px}
+.pk{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:10px 12px;cursor:pointer;font-size:14.5px}
+.pk:has(input:checked){border-color:var(--gold);background:rgba(245,196,81,.08)}
+.pk input{width:18px;height:18px;accent-color:#F5C451;flex:none}
+.pk span{flex:1}.pk em{font-style:normal;font-weight:800;color:var(--gold);white-space:nowrap}
+.sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;border-top:1px dashed var(--line);padding-top:16px}
+.sum .l{color:var(--mut);font-size:14px}.sum .l s{margin-right:8px}
+.sum .tot{font-size:30px;font-weight:900;color:var(--gold);line-height:1.1}
+.sum .save{color:var(--green);font-weight:700;font-size:14px}
+.btn{border:0;cursor:pointer;background:linear-gradient(90deg,var(--gold),#ffe08a);color:#0B1F3A;font:inherit;font-weight:800;border-radius:999px;padding:13px 24px;font-size:15px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.bform{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:10px;margin-top:18px}
+.bform input{width:100%;background:#081530;border:1px solid var(--line);border-radius:12px;color:var(--ink);font:inherit;padding:11px 14px}
+.bform .full{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.err{color:#fca5a5;font-size:14px}
+.bpay{display:grid;grid-template-columns:auto 1fr;gap:18px 24px;align-items:center;margin-top:18px}
+.bpay img{background:#fff;border-radius:14px;padding:6px;width:210px;height:210px}
+.bpay table{border-collapse:collapse;font-size:15px}.bpay td{padding:4px 12px 4px 0;vertical-align:top}.bpay td:first-child{color:var(--mut)}
+.mono{font-family:Consolas,monospace;background:rgba(245,196,81,.12);padding:2px 6px;border-radius:6px}
+.cp{background:none;border:1px solid var(--line);color:var(--cyan);border-radius:8px;font:inherit;font-size:12px;padding:2px 8px;cursor:pointer;margin-left:6px}
+.note{color:var(--mut);font-size:13.5px;margin:10px 0 0}
+.ok{border:1px solid var(--green);background:rgba(52,211,153,.08);border-radius:16px;padding:18px;margin-top:18px}
+@media(max-width:560px){.bpay{grid-template-columns:1fr;justify-items:center}.bundle{padding:22px 16px}}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--mut);font-size:13px;text-align:center}
 footer a{color:var(--cyan)}
 </style>
@@ -78,10 +114,46 @@ footer a{color:var(--cyan)}
     <li><b>1</b>Chọn khoá, điền thông tin</li>
     <li><b>2</b>Quét QR chuyển khoản</li>
     <li><b>3</b>Nhận tài khoản qua email, vào học ngay</li>
+    <li><a href="#muanhieu" style="color:var(--gold);font-weight:700">Mua từ 2 khoá: giảm thêm đến 25% ›</a></li>
   </ul>
 </div></section>
 
-<main class="wrap"><div class="grid" id="grid"></div></main>
+<main class="wrap"><div class="grid" id="grid"></div>
+
+<section class="bundle" id="muanhieu">
+  <div class="lbl">MUA NHIỀU KHOÁ</div>
+  <h2>Học nhiều khoá, <span style="color:var(--cyan)">học phí giảm thêm</span></h2>
+  <p class="sub">Chọn từ 2 khoá trở lên, hệ thống tự giảm thêm trên giá đang bán. Một lần chuyển khoản, mở đủ tất cả các khoá trong cùng một tài khoản học.</p>
+  <ul class="tiers" id="tiers"></ul>
+  <div class="combos" id="combos"></div>
+  <div class="picks" id="picks"></div>
+  <div class="sum">
+    <div><div class="l" id="sumL">Chọn ít nhất 2 khoá để được giảm thêm.</div><div class="tot" id="sumT">0đ</div><div class="save" id="sumS"></div></div>
+    <button class="btn" id="bGo" disabled>Đăng ký gói này ›</button>
+  </div>
+  <form class="bform" id="bForm" novalidate hidden>
+    <input name="ten" placeholder="Họ và tên" autocomplete="name">
+    <input name="sdt" placeholder="Số điện thoại" inputmode="tel" autocomplete="tel">
+    <input name="email" placeholder="Email nhận tài khoản học" type="email" autocomplete="email">
+    <div class="full"><button class="btn" type="submit" id="bSub">Lấy mã QR chuyển khoản ›</button><span class="err" id="bErr"></span></div>
+  </form>
+  <div id="bPay" hidden>
+    <div class="bpay">
+      <img id="bQr" alt="Mã QR chuyển khoản học phí gói khoá học">
+      <table>
+        <tr><td>Số tiền</td><td><b id="bAmt"></b></td></tr>
+        <tr><td>Ngân hàng</td><td>ACB</td></tr>
+        <tr><td>Số tài khoản</td><td><b id="bAcc">10688187</b><button class="cp" data-cp="bAcc" type="button">Chép</button></td></tr>
+        <tr><td>Chủ tài khoản</td><td>CONG TY TNHH ACCA CONSULTING VIETNAM</td></tr>
+        <tr><td>Nội dung</td><td><span class="mono" id="bMemo"></span><button class="cp" data-cp="bMemo" type="button">Chép</button></td></tr>
+      </table>
+    </div>
+    <p class="note" id="bWait">Giữ nguyên nội dung chuyển khoản. Tiền vào là hệ thống tự gửi email gồm link vào học, tên đăng nhập và mật khẩu, mở đủ các khoá đã chọn.</p>
+    <p class="note">Sau 30 phút chưa nhận được email? <a href="https://zalo.me/0938847699" target="_blank" rel="noopener" style="color:var(--cyan)">Nhắn Zalo 0938 847 699</a> · <a href="#" id="bBack" style="color:var(--cyan)">Đổi lựa chọn</a></p>
+  </div>
+  <div class="ok" id="bOk" hidden><b>Đã nhận học phí!</b> Tài khoản học đã được gửi tới <b id="bOkMail"></b>. Vào <a href="/hoc/" style="color:var(--cyan)">icca.vn/hoc</a> để bắt đầu học.</div>
+</section>
+</main>
 
 <footer><div class="wrap">
   ICCA Academy · Hỗ trợ: <a href="https://zalo.me/0938847699" target="_blank" rel="noopener">Zalo 0938 847 699</a> · Đã có tài khoản? <a href="/hoc/">Vào học</a><br>
@@ -95,17 +167,17 @@ footer a{color:var(--cyan)}
      price/oldPrice: số tiền; oldPrice = 0 nếu không giảm giá
      hot: true = khoá nổi bật; soon: true = sắp ra mắt (không bán) */
   var COURSES = [
-    { url:"ai-ke-toan/", label:"KHOÁ HỌC", name:"AI Thực Chiến Dành Cho Kế\u00a0Toán", tagline:"Tăng tốc công việc x100. AI đọc hoá đơn ra Excel, đối chiếu sao kê, tra thuế 2026 có căn cứ, tự động hoá việc lặp lại.",
-      meta:["8 buổi","Thực hành chứng từ thật","Không cần lập trình"], price:999000, oldPrice:2999000, img:"ai-ke-toan/anh-bia.jpg", tag:"Ưu đãi khai giảng", hot:true },
-    { url:"ai-chu-doanh-nghiep/", label:"KHOÁ HỌC", name:"AI Thực Chiến Dành Cho Chủ Doanh\u00a0Nghiệp", tagline:"Hiểu số nhanh, quyết chắc hơn. Dùng AI đọc báo cáo tài chính, hỏi thuế có căn cứ, bán hàng, viết quy trình, dựng đội trợ lý AI.",
+    { code:"AIKT", url:"ai-ke-toan/", label:"KHOÁ HỌC", name:"AI Thực Chiến Dành Cho Kế\u00a0Toán", tagline:"Tăng tốc công việc x100. AI đọc hoá đơn ra Excel, đối chiếu sao kê, tra thuế 2026 có căn cứ, tự động hoá việc lặp lại.",
+      meta:["8 buổi","Thực hành chứng từ thật","Không cần lập trình"], price:799000, oldPrice:1999000, img:"ai-ke-toan/anh-bia.jpg", tag:"Ưu đãi khai giảng", hot:true },
+    { code:"AICDN", url:"ai-chu-doanh-nghiep/", label:"KHOÁ HỌC", name:"AI Thực Chiến Dành Cho Chủ Doanh\u00a0Nghiệp", tagline:"Hiểu số nhanh, quyết chắc hơn. Dùng AI đọc báo cáo tài chính, hỏi thuế có căn cứ, bán hàng, viết quy trình, dựng đội trợ lý AI.",
       meta:["6 buổi","Cho chủ DN, giám đốc","Không cần biết kế toán"], price:999000, oldPrice:1999000, img:"ai-chu-doanh-nghiep/anh-bia.jpg", tag:"Mới" },
-    { url:"ai-co-ban/", label:"KHOÁ HỌC", name:"AI Cơ Bản Cho Người\u00a0Mới", tagline:"Giải ngố AI cho kế toán. Bắt đầu từ số 0: hiểu AI, biết cách hỏi, an toàn dữ liệu, giao ngay 10 việc hằng ngày cho AI.",
+    { code:"AICB", url:"ai-co-ban/", label:"KHOÁ HỌC", name:"AI Cơ Bản Cho Người\u00a0Mới", tagline:"Giải ngố AI cho kế toán. Bắt đầu từ số 0: hiểu AI, biết cách hỏi, an toàn dữ liệu, giao ngay 10 việc hằng ngày cho AI.",
       meta:["5 buổi ngắn","Từ con số 0"], price:299000, oldPrice:999000, img:"ai-co-ban/anh-bia.jpg", tag:"Cho người mới" },
-    { url:"10-cong-cu-ai/", label:"KHOÁ HỌC", name:"Thành Thạo 10 Công Cụ\u00a0AI", tagline:"Đúng việc, đúng công cụ. ChatGPT, Gemini, Claude, Copilot, Perplexity, NotebookLM, Canva, Gamma, CapCut, n8n từ cơ bản tới nâng cao.",
+    { code:"AI10", url:"10-cong-cu-ai/", label:"KHOÁ HỌC", name:"Thành Thạo 10 Công Cụ\u00a0AI", tagline:"Đúng việc, đúng công cụ. ChatGPT, Gemini, Claude, Copilot, Perplexity, NotebookLM, Canva, Gamma, CapCut, n8n từ cơ bản tới nâng cao.",
       meta:["10 buổi","Cơ bản → nâng cao"], price:499000, oldPrice:1390000, img:"10-cong-cu-ai/anh-bia.jpg", tag:"Mới" },
-    { url:"doanh-nghiep-1-nguoi/", label:"KHOÁ HỌC", name:"Doanh Nghiệp 1 Người Với\u00a0AI", tagline:"Tối ưu chi phí, kinh doanh hiệu quả. Một người cùng AI làm marketing, bán hàng, chăm khách, thu chi, thuế và tự động hoá.",
+    { code:"DN1", url:"doanh-nghiep-1-nguoi/", label:"KHOÁ HỌC", name:"Doanh Nghiệp 1 Người Với\u00a0AI", tagline:"Tối ưu chi phí, kinh doanh hiệu quả. Một người cùng AI làm marketing, bán hàng, chăm khách, thu chi, thuế và tự động hoá.",
       meta:["7 buổi","Cho người tự kinh doanh"], price:799000, oldPrice:1999000, img:"doanh-nghiep-1-nguoi/anh-bia.jpg", tag:"Mới" },
-    { url:"kiem-tien-voi-ai/", label:"KHOÁ HỌC", name:"Kiếm Tiền Với\u00a0AI", tagline:"Học hơn 10 cách có thêm thu nhập với AI: nội dung, thiết kế, video, sản phẩm số, dịch vụ AI cho doanh nghiệp nhỏ. Không cam kết thu nhập.",
+    { code:"KTAI", url:"kiem-tien-voi-ai/", label:"KHOÁ HỌC", name:"Kiếm Tiền Với\u00a0AI", tagline:"Học hơn 10 cách có thêm thu nhập với AI: nội dung, thiết kế, video, sản phẩm số, dịch vụ AI cho doanh nghiệp nhỏ. Không cam kết thu nhập.",
       meta:["8 buổi","Có sản phẩm mẫu thật"], price:2999000, oldPrice:7999000, img:"kiem-tien-voi-ai/anh-bia.jpg", tag:"Mới" }
   ];
 
@@ -124,6 +196,99 @@ footer a{color:var(--cyan)}
       '<div class="meta">' + (c.meta || []).map(function(m){ return '<span>' + esc(m) + '</span>'; }).join("") + '</div>' +
       '<div class="foot"><div>' + priceHtml + '</div><span class="go">' + (c.soon ? "Nhận thông báo" : "Xem chi tiết ›") + '</span></div></div></a>';
   }).join("");
+  /* ===== MUA NHIỀU KHOÁ — khớp với HocVien.gs (BUNDLE_TIERS, COMBOS); máy chủ tính lại số tiền khi ghi đơn ===== */
+  var LEAD_URL = "https://script.google.com/macros/s/AKfycbzuk_oo1okSqu5UT5V5ZG9vdqzFckXdY0vsR6LHjM_GyibH6MUXL6pZ6rXXX1kFceEk/exec";
+  var PAY = { bin:"970416", accNo:"10688187", holder:"CONG TY TNHH ACCA CONSULTING VIETNAM" };
+  var TIERS = [[6,25],[4,20],[3,15],[2,10]];
+  var COMBOS = [
+    { id:"CBKT",  ten:"Combo Kế toán",          khoa:["AICB","AIKT","KTDV","KTT"] },
+    { id:"CBCDN", ten:"Combo Chủ doanh nghiệp", khoa:["AICDN","CEO","CFO","DN1"] },
+    { id:"CBKN",  ten:"Combo Khởi nghiệp nhỏ",  khoa:["AICB","AI10","HKD","DN1"] }
+  ];
+  var $ = function(s){ return document.getElementById(s); };
+  var SALE = COURSES.filter(function(c){ return c.code && !c.soon; });
+  var byCode = {}; SALE.forEach(function(c){ byCode[c.code] = c; });
+  function quote(codes, combo){
+    var list = codes.filter(function(k, i){ return byCode[k] && codes.indexOf(k) === i; });
+    var tong = list.reduce(function(s, k){ return s + byCode[k].price; }, 0), pct = 0;
+    for (var i = 0; i < TIERS.length; i++) if (list.length >= TIERS[i][0]) { pct = TIERS[i][1]; break; }
+    var raw = tong * (100 - pct) / 100;
+    var gia = list.length < 2 ? tong : combo ? Math.floor((raw + 1000) / 10000) * 10000 - 1000 : Math.floor(raw / 1000) * 1000;
+    if (!(gia > 0)) gia = Math.floor(raw / 1000) * 1000;
+    return { codes:list, tong:tong, pct:pct, gia:gia, combo:combo || "" };
+  }
+  function nm(c){ return c.name.replace(/ /g, " "); }
+  $("tiers").innerHTML = [[2,10],[3,15],[4,20],[6,25]].map(function(t, i){
+    return '<li data-n="' + t[0] + '">' + (t[0] === 4 ? "4–5 khoá" : t[0] === 6 ? "Từ 6 khoá" : t[0] + " khoá") + ": giảm <b>" + t[1] + "%</b></li>";
+  }).join("");
+  var combos = COMBOS.map(function(c){ var q = quote(c.khoa, c.id); q.ten = c.ten; return q; }).filter(function(q){ return q.codes.length >= 2; });
+  $("combos").innerHTML = combos.map(function(q, i){
+    return '<button type="button" class="cb" data-i="' + i + '"><b>' + esc(q.ten) + '</b><small>' + q.codes.map(function(k){ return esc(nm(byCode[k])); }).join(" + ") +
+      '</small><span class="p">' + money(q.gia) + '</span><s>' + money(q.tong) + '</s></button>';
+  }).join("");
+  $("picks").innerHTML = SALE.map(function(c){
+    return '<label class="pk"><input type="checkbox" value="' + c.code + '"><span>' + esc(nm(c)) + '</span><em>' + money(c.price) + '</em></label>';
+  }).join("");
+  var cur = null, boxes = [].slice.call($("picks").querySelectorAll("input"));
+  function render(combo){
+    var codes = boxes.filter(function(b){ return b.checked; }).map(function(b){ return b.value; });
+    cur = quote(codes, combo);
+    [].forEach.call($("combos").children, function(b){ b.classList.toggle("on", !!combo && combos[+b.dataset.i].combo === combo); });
+    var n = cur.codes.length;
+    [].forEach.call($("tiers").children, function(li){ var k = +li.dataset.n; li.classList.toggle("on", n >= k && (k === 6 || n < (k === 2 ? 3 : k === 3 ? 4 : 6))); });
+    $("sumT").textContent = money(cur.gia);
+    $("sumL").innerHTML = n < 2 ? (n ? "Thêm 1 khoá nữa để được giảm 10%." : "Chọn ít nhất 2 khoá để được giảm thêm.")
+      : "<s>" + money(cur.tong) + "</s>" + n + " khoá" + (combo ? " · " + esc(combos.filter(function(q){ return q.combo === combo; })[0].ten) : "") + " · giảm " + cur.pct + "%";
+    $("sumS").textContent = n >= 2 ? "Tiết kiệm được " + money(cur.tong - cur.gia) : "";
+    $("bGo").disabled = n < 2;
+  }
+  boxes.forEach(function(b){ b.addEventListener("change", function(){ render(""); }); });
+  $("combos").addEventListener("click", function(e){
+    var b = e.target.closest(".cb"); if (!b) return;
+    var q = combos[+b.dataset.i];
+    boxes.forEach(function(x){ x.checked = q.codes.indexOf(x.value) >= 0; });
+    render(q.combo);
+  });
+  render("");
+  $("bGo").addEventListener("click", function(){ $("bForm").hidden = false; $("bForm").ten.focus(); });
+  function fold(s){ return String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D"); }
+  var watchT = null;
+  $("bForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var f = e.target, ten = f.ten.value.trim(), sdt = f.sdt.value.replace(/[^\d]/g,""), email = f.email.value.trim();
+    if (!ten) { $("bErr").textContent = "Anh chị điền giúp họ tên."; f.ten.focus(); return; }
+    if (!/^0\d{9,10}$/.test(sdt) && !/^84\d{9,10}$/.test(sdt)) { $("bErr").textContent = "Số điện thoại chưa đúng (10–11 số, bắt đầu bằng 0)."; f.sdt.focus(); return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { $("bErr").textContent = "Email chưa đúng định dạng."; f.email.focus(); return; }
+    if (!cur || cur.codes.length < 2) { $("bErr").textContent = "Chọn ít nhất 2 khoá."; return; }
+    $("bErr").textContent = ""; $("bSub").disabled = true; $("bSub").textContent = "Đang tạo đơn…";
+    var q = cur, memo = (fold(ten).toUpperCase().replace(/[^A-Z ]/g,"").replace(/\s+/g," ").trim().slice(0,20) + " " + sdt + " GOI").trim();
+    var d = { action:"order", khoa:q.codes.join(","), combo:q.combo, ten:ten, sdt:sdt, email:email, noi_dung_ck:memo, nguon:"web-goi" };
+    fetch(LEAD_URL, { method:"POST", headers:{ "Content-Type":"text/plain;charset=utf-8" }, body:JSON.stringify(d) })
+      .then(function(r){ return r.json(); }).catch(function(){ return null; })
+      .then(function(){ return fetch(LEAD_URL + "?action=quote&khoa=" + encodeURIComponent(q.codes.join(",")) + "&combo=" + q.combo).then(function(r){ return r.json(); }).catch(function(){ return null; }); })
+      .then(function(sv){
+        var amt = sv && sv.ok && sv.so_tien ? sv.so_tien : q.gia;   // số tiền máy chủ là chuẩn
+        $("bAmt").textContent = money(amt); $("bMemo").textContent = memo;
+        $("bQr").src = "https://img.vietqr.io/image/" + PAY.bin + "-" + PAY.accNo + "-compact2.png?amount=" + amt + "&addInfo=" + encodeURIComponent(memo) + "&accountName=" + encodeURIComponent(PAY.holder);
+        $("bForm").hidden = true; $("bPay").hidden = false; $("bSub").disabled = false; $("bSub").textContent = "Lấy mã QR chuyển khoản ›";
+        $("bWait").textContent = "Đã gửi email xác nhận tới " + email + ". Giữ nguyên nội dung chuyển khoản. Tiền vào là hệ thống tự gửi link vào học, tên đăng nhập và mật khẩu, mở đủ " + q.codes.length + " khoá đã chọn.";
+        $("bPay").scrollIntoView({ behavior:"smooth", block:"center" });
+        var khoa = sv && sv.codes ? sv.codes.join(",") : q.codes.join(","), n = 0;
+        clearInterval(watchT);
+        watchT = setInterval(function(){
+          if (++n > 225 || $("bPay").hidden) { clearInterval(watchT); return; }
+          fetch(LEAD_URL + "?action=status&khoa=" + encodeURIComponent(khoa) + "&sdt=" + encodeURIComponent(sdt)).then(function(r){ return r.json(); }).then(function(r){
+            if (r && r.trang_thai === "DA_KICH_HOAT") { clearInterval(watchT); $("bPay").hidden = true; $("bOk").hidden = false; $("bOkMail").textContent = r.email || email; }
+          }).catch(function(){});
+        }, 8000);
+      });
+  });
+  $("bBack").addEventListener("click", function(e){ e.preventDefault(); clearInterval(watchT); $("bPay").hidden = true; $("bForm").hidden = false; });
+  document.addEventListener("click", function(e){
+    var b = e.target.closest("[data-cp]"); if (!b) return;
+    var t = $(b.dataset.cp).textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function(){ var o = b.textContent; b.textContent = "Đã chép"; setTimeout(function(){ b.textContent = o; }, 1200); }, function(){ prompt("Chép nội dung:", t); });
+  });
 })();
 </script>
 </body>
